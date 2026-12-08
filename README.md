@@ -1,0 +1,1 @@
+Para obtener los resultados y lograr ver el panel interactivo (Dashboard) se debe de descargar la carpeta y ademas el archivo de extension .R, luego el corre el script de R para que este abra una nueva ventana en el explorador y luego se debe de seleccionar la carpeta para ver el dashboard

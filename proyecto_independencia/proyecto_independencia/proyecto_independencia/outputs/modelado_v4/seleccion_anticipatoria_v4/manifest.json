@@ -1,0 +1,156 @@
+{
+  "estado": "Forward, Backward y Stepwise ejecutados sobre matriz anticipatoria comC:n",
+  "fecha": "2026-12-02",
+  "entrada": "outputs/modelado_v4/matriz_anticipatoria_v4",
+  "salida": "outputs/modelado_v4/seleccion_anticipatoria_v4",
+  "escenarios": {
+    "base": {
+      "escenario": "base",
+      "referencia": "forward",
+      "comparacion_validacion": [
+        {
+          "Metodo": "forward",
+          "Terminos": 22,
+          "Coeficientes": 171,
+          "AIC": 406380.67118780967,
+          "BIC": 407989.1328368907,
+          "R2_ajuste": 0.3475744597060013,
+          "RMSE_validacion": 11.947768790739509,
+          "MAE_validacion": 9.326454723463005,
+          "N_validacion": 7141,
+          "Cobertura_validacion": 86.767922235722963
+        },
+        {
+          "Metodo": "backward",
+          "Terminos": 22,
+          "Coeficientes": 171,
+          "AIC": 406380.67118780967,
+          "BIC": 407989.1328368907,
+          "R2_ajuste": 0.3475744597060013,
+          "RMSE_validacion": 11.947768790739509,
+          "MAE_validacion": 9.326454723463005,
+          "N_validacion": 7141,
+          "Cobertura_validacion": 86.767922235722963
+        },
+        {
+          "Metodo": "stepwise",
+          "Terminos": 22,
+          "Coeficientes": 171,
+          "AIC": 406380.67118780967,
+          "BIC": 407989.1328368907,
+          "R2_ajuste": 0.3475744597060013,
+          "RMSE_validacion": 11.947768790739509,
+          "MAE_validacion": 9.326454723463005,
+          "N_validacion": 7141,
+          "Cobertura_validacion": 86.767922235722963
+        }
+      ],
+      "terminos_por_metodo": {
+        "forward": ["duracion_plan_dias", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_recibida_acumulada", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "valor_orden_acumulado_previo", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"],
+        "backward": ["duracion_plan_dias", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_recibida_acumulada", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "valor_orden_acumulado_previo", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"],
+        "stepwise": ["duracion_plan_dias", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_recibida_acumulada", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "valor_orden_acumulado_previo", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"]
+      },
+      "tiempo_segundos": 7.800000000000001
+    },
+    "favorable": {
+      "escenario": "favorable",
+      "referencia": "forward",
+      "comparacion_validacion": [
+        {
+          "Metodo": "forward",
+          "Terminos": 23,
+          "Coeficientes": 172,
+          "AIC": 415729.53954178671,
+          "BIC": 417346.83616766543,
+          "R2_ajuste": 0.3577058576344793,
+          "RMSE_validacion": 13.171186723581295,
+          "MAE_validacion": 10.68718638207368,
+          "N_validacion": 5534,
+          "Cobertura_validacion": 96.478382147838218
+        },
+        {
+          "Metodo": "backward",
+          "Terminos": 23,
+          "Coeficientes": 172,
+          "AIC": 415729.53954178671,
+          "BIC": 417346.83616766543,
+          "R2_ajuste": 0.3577058576344793,
+          "RMSE_validacion": 13.171186723581295,
+          "MAE_validacion": 10.68718638207368,
+          "N_validacion": 5534,
+          "Cobertura_validacion": 96.478382147838218
+        },
+        {
+          "Metodo": "stepwise",
+          "Terminos": 23,
+          "Coeficientes": 172,
+          "AIC": 415729.53954178671,
+          "BIC": 417346.83616766543,
+          "R2_ajuste": 0.3577058576344793,
+          "RMSE_validacion": 13.171186723581295,
+          "MAE_validacion": 10.68718638207368,
+          "N_validacion": 5534,
+          "Cobertura_validacion": 96.478382147838218
+        }
+      ],
+      "terminos_por_metodo": {
+        "forward": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "cantidad_ordenada_acumulada_previa", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"],
+        "backward": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "cantidad_ordenada_acumulada_previa", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"],
+        "stepwise": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "cantidad_ordenada_acumulada_previa", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"]
+      },
+      "tiempo_segundos": 7.19
+    },
+    "adverso": {
+      "escenario": "adverso",
+      "referencia": "forward",
+      "comparacion_validacion": [
+        {
+          "Metodo": "forward",
+          "Terminos": 22,
+          "Coeficientes": 171,
+          "AIC": 385307.77489373222,
+          "BIC": 386925.36443786387,
+          "R2_ajuste": 0.3272656875180411,
+          "RMSE_validacion": 9.941954137037971,
+          "MAE_validacion": 7.683254175122891,
+          "N_validacion": 6248,
+          "Cobertura_validacion": 71.495594461608874
+        },
+        {
+          "Metodo": "backward",
+          "Terminos": 22,
+          "Coeficientes": 171,
+          "AIC": 385307.77489373222,
+          "BIC": 386925.36443786387,
+          "R2_ajuste": 0.3272656875180411,
+          "RMSE_validacion": 9.941954137037971,
+          "MAE_validacion": 7.683254175122891,
+          "N_validacion": 6248,
+          "Cobertura_validacion": 71.495594461608874
+        },
+        {
+          "Metodo": "stepwise",
+          "Terminos": 22,
+          "Coeficientes": 171,
+          "AIC": 385307.77489373222,
+          "BIC": 386925.36443786387,
+          "R2_ajuste": 0.3272656875180411,
+          "RMSE_validacion": 9.941954137037971,
+          "MAE_validacion": 7.683254175122891,
+          "N_validacion": 6248,
+          "Cobertura_validacion": 71.495594461608874
+        }
+      ],
+      "terminos_por_metodo": {
+        "forward": ["importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"],
+        "backward": ["importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"],
+        "stepwise": ["importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa"]
+      },
+      "tiempo_segundos": 7.610000000000001
+    }
+  },
+  "prueba_consultada": false,
+  "dashboard_modificado": false,
+  "bases_modificadas": false,
+  "regla_referencia": "menor RMSE de validaciC3n; empates por menor complejidad y AIC"
+}

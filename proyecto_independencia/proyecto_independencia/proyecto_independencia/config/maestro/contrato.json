@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "clasificaciones_oficiales": [
+    "DS19",
+    "DS49",
+    "DS01",
+    "Inmobiliaria"
+  ],
+  "estados_clasificacion": [
+    "pendiente",
+    "confirmada"
+  ],
+  "origenes_variables": [
+    "real",
+    "derivada",
+    "simulada",
+    "supuesto_externo"
+  ],
+  "campos_proyecto": [
+    "proyecto_id",
+    "nombre",
+    "archivo_presto",
+    "clasificacion_original",
+    "clasificacion_propuesta",
+    "clasificacion_oficial",
+    "estado_clasificacion",
+    "fuente_confirmacion"
+  ],
+  "campos_variable": [
+    "variable_id",
+    "nombre_fuente",
+    "origen",
+    "tipo",
+    "unidad",
+    "granularidad",
+    "definicion",
+    "fuente",
+    "regla"
+  ],
+  "regla_n_viv": "Número de viviendas según criterio interno de Constructora Independencia: un pareo completo cuenta como una unidad y cada departamento como una vivienda.",
+  "relaciones_futuras": {
+    "proyecto_tipologia": {
+      "clave": [
+        "proyecto_id",
+        "tipologia_id"
+      ],
+      "referencia": "proyecto_id -> proyectos.proyecto_id"
+    },
+    "observacion": {
+      "clave": [
+        "proyecto_id",
+        "tipologia_id",
+        "variable_id",
+        "fuente_id"
+      ],
+      "referencias": [
+        "proyecto_tipologia",
+        "variables.variable_id"
+      ],
+      "campos": [
+        "valor",
+        "unidad",
+        "archivo",
+        "hoja",
+        "columna",
+        "estado_validacion"
+      ]
+    }
+  }
+}

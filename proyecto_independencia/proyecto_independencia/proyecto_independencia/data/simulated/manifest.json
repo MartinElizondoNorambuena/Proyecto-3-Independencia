@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "ejecucion_id": "SIM-20261021-v2",
+  "semilla": 20261021,
+  "advertencia": "Todos los valores numéricos de este archivo son parámetros de sensibilidad para demostrar y comparar el flujo analítico; su calibración se realizará con registros operacionales.",
+  "nota_parametrizacion": {
+    "estado": "exploratorio_no_calibrado",
+    "proposito": "Comparar sensibilidad del flujo y demostrar trazabilidad mientras no haya registros operacionales completos.",
+    "respaldo": "La literatura chilena e internacional respalda los procesos y relaciones representados, pero no estima estos valores para Constructora Independencia.",
+    "interpretacion": "Los escenarios no son pronósticos ni probabilidades de ocurrencia. No deben presentarse como comportamiento esperado de la empresa.",
+    "criterio_recalibracion": "Usar Presto ya disponible y fuentes públicas chilenas cuando midan la variable pertinente; complementar mecanismos con casos publicados. Si no hay cifra pública comparable, mantener sensibilidad hipotética sin asignar probabilidades ni solicitar registros confidenciales de la empresa.",
+    "revision_fuentes_2026_11": "Se decidió no aplicar variación simulada a los precios de compra. Las órdenes usan el precio unitario de referencia de Presto; el cruce exploratorio con IPMIC queda como antecedente, no se aplica al generador.",
+    "proxima_accion": "Revisar y aprobar las reglas simuladas restantes por base antes de modificar parámetros o regenerar datos."
+  },
+  "fuentes": {
+    "real": "Presto consolidado",
+    "simulada": "escenarios.json"
+  },
+  "archivos_comunes": {
+    "maestro_presupuesto.csv": 14622,
+    "programacion_obra.csv": 153
+  },
+  "escenarios": {
+    "favorable": {
+      "avance_obra.csv": 700,
+      "ordenes_compra.csv": 14622,
+      "recepciones.csv": 16094,
+      "movimientos_bodega.csv": 102315,
+      "consumo_analitico.csv": 95391
+    },
+    "base": {
+      "avance_obra.csv": 829,
+      "ordenes_compra.csv": 14622,
+      "recepciones.csv": 18362,
+      "movimientos_bodega.csv": 104583,
+      "consumo_analitico.csv": 95391
+    },
+    "adverso": {
+      "avance_obra.csv": 1119,
+      "ordenes_compra.csv": 14622,
+      "recepciones.csv": 21224,
+      "movimientos_bodega.csv": 107445,
+      "consumo_analitico.csv": 95391
+    }
+  }
+}

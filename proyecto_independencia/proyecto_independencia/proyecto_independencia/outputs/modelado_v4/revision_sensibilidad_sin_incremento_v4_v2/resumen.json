@@ -1,0 +1,2540 @@
+{
+  "estado": "Sensibilidad sin incremento descompuesta; sin seleccion ni prueba",
+  "fecha": "2026-12-02",
+  "familias": {
+    "avance_acumulado": ["avance_observado_pct", "brecha_avance_pct"],
+    "presupuesto_del_periodo": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+    "programacion_y_calendario": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo"],
+    "estructura_presupuestaria": ["precio_unitario_referencia", "importe_referencia", "clasificacion_oficial", "unidad_material", "tipologia_id"],
+    "compra_del_mismo_periodo": "cantidad_comprada_periodo",
+    "historial_de_abastecimiento": ["cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"]
+  },
+  "resultados": {
+    "base": {
+      "factor_consumo": 1,
+      "n_ajuste": 89878,
+      "n_validacion": 8230,
+      "tipos_validacion": {
+        "Casas": 8230
+      },
+      "familias": {
+        "avance_acumulado": ["avance_observado_pct", "brecha_avance_pct"],
+        "presupuesto_del_periodo": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+        "programacion_y_calendario": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo"],
+        "estructura_presupuestaria": ["precio_unitario_referencia", "importe_referencia", "clasificacion_oficial", "unidad_material", "tipologia_id"],
+        "compra_del_mismo_periodo": "cantidad_comprada_periodo",
+        "historial_de_abastecimiento": ["cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"]
+      },
+      "filas_validacion_con_categorias_soportadas": 8225,
+      "especificaciones": {
+        "completo_32": {
+          "terminos": ["avance_observado_pct", "presupuesto_pct_periodo", "cantidad_presupuestada_periodo", "cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "brecha_avance_pct", "movimientos_no_recepcion_previos"],
+          "n_terminos": 32,
+          "n_coeficientes": 181,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 4.292650194304428,
+              "MAE": 2.930240304428214,
+              "R2": 0.8690327066537891,
+              "R2_ajustado": 0.8687698872417428
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 7.048418089446304,
+              "MAE": 5.025143099450094,
+              "R2": 0.7477361686807011,
+              "R2_ajustado": 0.7412083524590977
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 4.292650548153796,
+              "MAE": 2.930240448921268,
+              "R2": 0.8690326857976028,
+              "R2_ajustado": 0.8687698663437032
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 7.126532917280606,
+              "MAE": 5.106499547356579,
+              "R2": 0.7379327833892846,
+              "R2_ajustado": 0.7320685244397658
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999961,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 9.729581825004842e-07
+          }
+        },
+        "sin_avance_acumulado": {
+          "terminos": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo", "cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 30,
+          "n_coeficientes": 179,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 5.247365379960582,
+              "MAE": 3.667359582166865,
+              "R2": 0.8042983602629166,
+              "R2_ajustado": 0.8039100070831353
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 8.337782673025385,
+              "MAE": 6.37298645580535,
+              "R2": 0.6470015365337896,
+              "R2_ajustado": 0.6379711073160567
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 5.247365604968196,
+              "MAE": 3.667359571083903,
+              "R2": 0.8042983445784846,
+              "R2_ajustado": 0.8039099913675789
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 8.414219880259305,
+              "MAE": 6.45114308687302,
+              "R2": 0.6346712770141343,
+              "R2_ajustado": 0.6265891849570271
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999962,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 9.257498694622601e-07
+          }
+        },
+        "sin_avance_ni_presupuesto_periodo": {
+          "terminos": ["cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 28,
+          "n_coeficientes": 177,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.519611717343608,
+              "MAE": 7.455507161745621,
+              "R2": 0.3559044139438159,
+              "R2_ajustado": 0.3546406507399956
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 12.047435644575589,
+              "MAE": 9.394090835689992,
+              "R2": 0.2630111740051834,
+              "R2_ajustado": 0.2443746749570386
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.519611876722179,
+              "MAE": 7.455507101580344,
+              "R2": 0.3559043959937438,
+              "R2_ajustado": 0.354640632754704
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 12.027020161729133,
+              "MAE": 9.39074675908544,
+              "R2": 0.2535990505233923,
+              "R2_ajustado": 0.2372761669364287
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999917,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 9.247718544965654e-07
+          }
+        },
+        "sin_curvas_ni_consumo_previo": {
+          "terminos": ["cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 27,
+          "n_coeficientes": 176,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.519729131432493,
+              "MAE": 7.455751240016213,
+              "R2": 0.3558885254044472,
+              "R2_ajustado": 0.3546319256847729
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 12.046469973850872,
+              "MAE": 9.39309179028017,
+              "R2": 0.2631293169912515,
+              "R2_ajustado": 0.2446043393261845
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.519729290841862,
+              "MAE": 7.455751185265849,
+              "R2": 0.3558885074500306,
+              "R2_ajustado": 0.354631907695329
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 12.026717336093851,
+              "MAE": 9.390221378542655,
+              "R2": 0.2536366369734173,
+              "R2_ajustado": 0.2374093306583904
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999918,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 9.247483373560657e-07
+          }
+        },
+        "solo_avance_acumulado": {
+          "terminos": ["avance_observado_pct", "brecha_avance_pct"],
+          "n_terminos": 2,
+          "n_coeficientes": 3,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.601704448312416,
+              "MAE": 7.306769161318373,
+              "R2": 0.3447477503194532,
+              "R2_ajustado": 0.3447331689063865
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 13.94342102244304,
+              "MAE": 10.042735245325211,
+              "R2": 0.01278815995743976,
+              "R2_ajustado": 0.01251139745672691
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.601704620879534,
+              "MAE": 7.306769171128646,
+              "R2": 0.3447477304459875,
+              "R2_ajustado": 0.3447331490324786
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 14.011308701906827,
+              "MAE": 10.139336714034068,
+              "R2": -0.01300947757295257,
+              "R2_ajustado": -0.01325589194356147
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999999,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.814007350022392e-07
+          }
+        },
+        "solo_presupuesto_periodo": {
+          "terminos": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+          "n_terminos": 2,
+          "n_coeficientes": 3,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 5.96144648628538,
+              "MAE": 4.29659101469623,
+              "R2": 0.7474105816686945,
+              "R2_ajustado": 0.7474049607636968
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 9.099040603852428,
+              "MAE": 6.977449995324138,
+              "R2": 0.5795998336008847,
+              "R2_ajustado": 0.5794819754101365
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 5.96144662796454,
+              "MAE": 4.296591024901358,
+              "R2": 0.7474105710811074,
+              "R2_ajustado": 0.7474049501758742
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 9.189736923488667,
+              "MAE": 7.056064428914834,
+              "R2": 0.5642250486996025,
+              "R2_ajustado": 0.5641190465222004
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 1,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 4.444788218687861e-08
+          }
+        },
+        "solo_programacion_calendario": {
+          "terminos": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo"],
+          "n_terminos": 6,
+          "n_coeficientes": 17,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.879563849604873,
+              "MAE": 8.810651029456844,
+              "R2": 0.1587311202270691,
+              "R2_ajustado": 0.1585813299723828
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 13.415681281929208,
+              "MAE": 10.896740878234731,
+              "R2": 0.08610324045461415,
+              "R2_ajustado": 0.0840495398713661
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.879563932805029,
+              "MAE": 8.810650986294169,
+              "R2": 0.1587311120843042,
+              "R2_ajustado": 0.1585813218281682
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 13.401614247358378,
+              "MAE": 10.870140349511864,
+              "R2": 0.07323349070813301,
+              "R2_ajustado": 0.0714269283118526
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.999999999999996,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 4.368447373714122e-07
+          }
+        },
+        "solo_estructura_presupuestaria": {
+          "terminos": ["precio_unitario_referencia", "importe_referencia", "clasificacion_oficial", "unidad_material", "tipologia_id"],
+          "n_terminos": 5,
+          "n_coeficientes": 142,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 11.691940073539852,
+              "MAE": 9.499669086295212,
+              "R2": 0.02840557387606324,
+              "R2_ajustado": 0.02687893112306028
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 14.089131005268015,
+              "MAE": 11.577437949166507,
+              "R2": -0.007952549940960507,
+              "R2_ajustado": -0.02827010670174324
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 11.691940119296753,
+              "MAE": 9.499669054611285,
+              "R2": 0.02840557172741009,
+              "R2_ajustado": 0.02687892897103106
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 14.010629738778054,
+              "MAE": 11.467926635847583,
+              "R2": -0.01291130267233265,
+              "R2_ajustado": -0.03058054598258853
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999328,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 7.354338215937606e-07
+          }
+        },
+        "solo_compra_mismo_periodo": {
+          "terminos": "cantidad_comprada_periodo",
+          "n_terminos": 1,
+          "n_coeficientes": 2,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 11.851676828544205,
+              "MAE": 9.48732224445676,
+              "R2": 0.001676131836821693,
+              "R2_ajustado": 0.001665024045329422
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 14.33572017662404,
+              "MAE": 11.604149026435927,
+              "R2": -0.04354385180510678,
+              "R2_ajustado": -0.04369010882708357
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 11.85167686188872,
+              "MAE": 9.487322158929377,
+              "R2": 0.001676131825483429,
+              "R2_ajustado": 0.001665024033990936
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 14.290076719175195,
+              "MAE": 11.525625252491485,
+              "R2": -0.05372000670855503,
+              "R2_ajustado": -0.05384814972286955
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 1,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 7.185183631797801e-09
+          }
+        },
+        "solo_historial_abastecimiento": {
+          "terminos": ["cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 16,
+          "n_coeficientes": 19,
+          "respuesta": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.428756266287635,
+              "MAE": 7.976860315802097,
+              "R2": 0.2270046377535608,
+              "R2_ajustado": 0.2268497960958478
+            },
+            "validacion": {
+              "n": 7137,
+              "cobertura_con_respuesta": 0.9994398543621341,
+              "RMSE": 13.14757163804288,
+              "MAE": 10.193226887881503,
+              "R2": 0.1222663166444504,
+              "R2_ajustado": 0.120046703508682
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89878,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.428756355666515,
+              "MAE": 7.976860335070996,
+              "R2": 0.2270046288446049,
+              "R2_ajustado": 0.2268497871851073
+            },
+            "validacion": {
+              "n": 8225,
+              "cobertura_con_respuesta": 0.9993924665856622,
+              "RMSE": 13.171169591918774,
+              "MAE": 10.236351369336097,
+              "R2": 0.1048315056505341,
+              "R2_ajustado": 0.1028679383950759
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.999999999999999,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.611095262832194e-07
+          }
+        }
+      },
+      "diagnosticos_completo_32": {
+        "reset": {
+          "metodo": "Ramsey RESET, F parcial clasica",
+          "H0": "Los terminos adicionales no aportan al modelo",
+          "estadistico": 50.918477493831801,
+          "df1": 2,
+          "df2": 89695,
+          "p": 7.923740853207908e-23,
+          "potencias": [2, 3],
+          "normalizacion": "Potencias de fitted centrado y escalado; mismo espacio ampliado con intercepto y fitted en X"
+        },
+        "bp": {
+          "metodo": "Breusch-Pagan studentizado de Koenker",
+          "H0": "Varianza de errores constante",
+          "estadistico": 36806.318754983113,
+          "df": 180,
+          "p": 0,
+          "n": 89878
+        },
+        "shapiro": {
+          "metodo": "Shapiro-Wilk sobre muestra aleatoria reproducible de residuos",
+          "H0": "Normalidad",
+          "W": 0.930703104455564,
+          "p": 3.073014218082069e-43,
+          "n": 5000,
+          "semilla": 20261201
+        },
+        "gvif": [
+          {
+            "variable": "avance_observado_pct",
+            "Df": 1,
+            "GVIF": 8.221108819285073,
+            "GVIF_ajustado": 2.867247603414305,
+            "VIF_si_1_df": 8.221108819285073
+          },
+          {
+            "variable": "presupuesto_pct_periodo",
+            "Df": 1,
+            "GVIF": 2.59934310409241,
+            "GVIF_ajustado": 1.612247842018221,
+            "VIF_si_1_df": 2.59934310409241
+          },
+          {
+            "variable": "cantidad_presupuestada_periodo",
+            "Df": 1,
+            "GVIF": 2.68896889000501,
+            "GVIF_ajustado": 1.639807577127576,
+            "VIF_si_1_df": 2.68896889000501
+          },
+          {
+            "variable": "cantidad_comprada_periodo",
+            "Df": 1,
+            "GVIF": 1.057169926116865,
+            "GVIF_ajustado": 1.028187690121247,
+            "VIF_si_1_df": 1.057169926116865
+          },
+          {
+            "variable": "precio_unitario_referencia",
+            "Df": 1,
+            "GVIF": 1.113239494119352,
+            "GVIF_ajustado": 1.055101651083606,
+            "VIF_si_1_df": 1.113239494119352
+          },
+          {
+            "variable": "importe_referencia",
+            "Df": 1,
+            "GVIF": 10.44530168711281,
+            "GVIF_ajustado": 3.231919195634818,
+            "VIF_si_1_df": 10.44530168711281
+          },
+          {
+            "variable": "duracion_plan_dias",
+            "Df": 1,
+            "GVIF": 18.954143099620516,
+            "GVIF_ajustado": 4.353635618608948,
+            "VIF_si_1_df": 18.954143099620516
+          },
+          {
+            "variable": "peso_actividad",
+            "Df": 1,
+            "GVIF": 16.132813891795404,
+            "GVIF_ajustado": 4.016567426521731,
+            "VIF_si_1_df": 16.132813891795404
+          },
+          {
+            "variable": "n_predecesoras",
+            "Df": 1,
+            "GVIF": 2.578820486177501,
+            "GVIF_ajustado": 1.605870631831064,
+            "VIF_si_1_df": 2.578820486177501
+          },
+          {
+            "variable": "dias_desde_inicio_actividad",
+            "Df": 1,
+            "GVIF": 12.931787522915561,
+            "GVIF_ajustado": 3.596079465600776,
+            "VIF_si_1_df": 12.931787522915561
+          },
+          {
+            "variable": "tiempo_serie_dias",
+            "Df": 1,
+            "GVIF": 2.250600468324129,
+            "GVIF_ajustado": 1.500200142755669,
+            "VIF_si_1_df": 2.250600468324129
+          },
+          {
+            "variable": "mes_periodo",
+            "Df": 11,
+            "GVIF": 11.47619342882561,
+            "GVIF_ajustado": 1.117307283828664,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "clasificacion_oficial",
+            "Df": 2,
+            "GVIF": 6.471883221594723,
+            "GVIF_ajustado": 1.594988911204278,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "unidad_material",
+            "Df": 22,
+            "GVIF": 31.290800976674806,
+            "GVIF_ajustado": 1.08140093996673,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "tipologia_id",
+            "Df": 115,
+            "GVIF": 368.10768673540332,
+            "GVIF_ajustado": 1.026021384606385,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "cantidad_ordenada_acumulada",
+            "Df": 1,
+            "GVIF": 4.581939044479157,
+            "GVIF_ajustado": 2.140546435954884,
+            "VIF_si_1_df": 4.581939044479157
+          },
+          {
+            "variable": "valor_orden_acumulado",
+            "Df": 1,
+            "GVIF": 10.263607669343171,
+            "GVIF_ajustado": 3.203686574767134,
+            "VIF_si_1_df": 10.263607669343171
+          },
+          {
+            "variable": "plazo_comprometido_promedio",
+            "Df": 1,
+            "GVIF": 3.846438650831111,
+            "GVIF_ajustado": 1.961233961268036,
+            "VIF_si_1_df": 3.846438650831111
+          },
+          {
+            "variable": "ordenes_previas",
+            "Df": 1,
+            "GVIF": 5.08128209395298,
+            "GVIF_ajustado": 2.254169934577467,
+            "VIF_si_1_df": 5.08128209395298
+          },
+          {
+            "variable": "cantidad_recibida_acumulada",
+            "Df": 1,
+            "GVIF": 4.065021686415364,
+            "GVIF_ajustado": 2.01618989344143,
+            "VIF_si_1_df": 4.065021686415364
+          },
+          {
+            "variable": "lead_time_promedio_previo",
+            "Df": 1,
+            "GVIF": 3.88412036304837,
+            "GVIF_ajustado": 1.970817181538757,
+            "VIF_si_1_df": 3.88412036304837
+          },
+          {
+            "variable": "proporcion_entregas_parciales_previas",
+            "Df": 1,
+            "GVIF": 2.122874834909664,
+            "GVIF_ajustado": 1.457008865762204,
+            "VIF_si_1_df": 2.122874834909664
+          },
+          {
+            "variable": "recepciones_previas",
+            "Df": 1,
+            "GVIF": 19.96086187798015,
+            "GVIF_ajustado": 4.46775803708976,
+            "VIF_si_1_df": 19.96086187798015
+          },
+          {
+            "variable": "dias_desde_ultima_recepcion",
+            "Df": 1,
+            "GVIF": 2.043606417698653,
+            "GVIF_ajustado": 1.429547626943102,
+            "VIF_si_1_df": 2.043606417698653
+          },
+          {
+            "variable": "saldo_stock_previo",
+            "Df": 1,
+            "GVIF": 11.078604851502016,
+            "GVIF_ajustado": 3.32845382294873,
+            "VIF_si_1_df": 11.078604851502016
+          },
+          {
+            "variable": "consumo_proxy_28d_previo",
+            "Df": 1,
+            "GVIF": 2.917049209978965,
+            "GVIF_ajustado": 1.707937121201763,
+            "VIF_si_1_df": 2.917049209978965
+          },
+          {
+            "variable": "entradas_bodega_28d_previas",
+            "Df": 1,
+            "GVIF": 5.404330307524456,
+            "GVIF_ajustado": 2.32472155483715,
+            "VIF_si_1_df": 5.404330307524456
+          },
+          {
+            "variable": "movimientos_28d",
+            "Df": 1,
+            "GVIF": 3.552683807245453,
+            "GVIF_ajustado": 1.884856442078668,
+            "VIF_si_1_df": 3.552683807245453
+          },
+          {
+            "variable": "tipo_movimiento_previo",
+            "Df": 3,
+            "GVIF": 14.015524666502671,
+            "GVIF_ajustado": 1.552750078993849,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "dias_desde_ultimo_movimiento",
+            "Df": 1,
+            "GVIF": 3.137318632111076,
+            "GVIF_ajustado": 1.771247761356687,
+            "VIF_si_1_df": 3.137318632111076
+          },
+          {
+            "variable": "brecha_avance_pct",
+            "Df": 1,
+            "GVIF": 2.410686910895992,
+            "GVIF_ajustado": 1.552638692966265,
+            "VIF_si_1_df": 2.410686910895992
+          },
+          {
+            "variable": "movimientos_no_recepcion_previos",
+            "Df": 1,
+            "GVIF": 18.982726112199895,
+            "GVIF_ajustado": 4.356917042152615,
+            "VIF_si_1_df": 18.982726112199895
+          }
+        ],
+        "temporal": {
+          "metodo": "Correlacion descriptiva por serie; solo semanas consecutivas",
+          "prueba_formal": false,
+          "resumen": {
+            "series_totales": 13595,
+            "series_con_al_menos_dos_filas": 13509,
+            "series_con_correlacion": 10016,
+            "pares": 55039,
+            "saltos_excluidos": 21244,
+            "mediana_r": 0.5375961136859209,
+            "mediana_abs_r": 0.6603733576463692,
+            "proporcion_abs_r_mayor_020": 0.8990615015974441
+          }
+        },
+        "por_proyecto": [
+          {
+            "proyecto_id": "PRY-001",
+            "n": 221,
+            "media_residuo": 0.04581561361059791,
+            "mediana_residuo": -0.5266040697969303,
+            "rmse": 2.536776845386476,
+            "_row": "PRY-001"
+          },
+          {
+            "proyecto_id": "PRY-002",
+            "n": 6146,
+            "media_residuo": -0.06369962166955274,
+            "mediana_residuo": 0.252546896357132,
+            "rmse": 4.172496314082411,
+            "_row": "PRY-002"
+          },
+          {
+            "proyecto_id": "PRY-003",
+            "n": 15663,
+            "media_residuo": 0.1361584585758094,
+            "mediana_residuo": 0.1316425518431948,
+            "rmse": 4.188766074787045,
+            "_row": "PRY-003"
+          },
+          {
+            "proyecto_id": "PRY-004",
+            "n": 15441,
+            "media_residuo": -0.1127616127123687,
+            "mediana_residuo": 0.2458382708925366,
+            "rmse": 4.137238435327276,
+            "_row": "PRY-004"
+          },
+          {
+            "proyecto_id": "PRY-005",
+            "n": 15346,
+            "media_residuo": -0.06996537935720346,
+            "mediana_residuo": -0.02442020257695682,
+            "rmse": 5.445068573636063,
+            "_row": "PRY-005"
+          },
+          {
+            "proyecto_id": "PRY-006",
+            "n": 12228,
+            "media_residuo": 0.0878057500503405,
+            "mediana_residuo": 0.2305320245125327,
+            "rmse": 5.107720167792546,
+            "_row": "PRY-006"
+          },
+          {
+            "proyecto_id": "PRY-007",
+            "n": 6834,
+            "media_residuo": 0.2997749825404929,
+            "mediana_residuo": -0.1818613650481702,
+            "rmse": 2.342598324714076,
+            "_row": "PRY-007"
+          },
+          {
+            "proyecto_id": "PRY-008",
+            "n": 12711,
+            "media_residuo": -0.03412721586083005,
+            "mediana_residuo": 0.3457443486498248,
+            "rmse": 3.683361417546413,
+            "_row": "PRY-008"
+          },
+          {
+            "proyecto_id": "PRY-009",
+            "n": 5288,
+            "media_residuo": -0.3072988730111037,
+            "mediana_residuo": -0.7689683462310013,
+            "rmse": 2.159811410105569,
+            "_row": "PRY-009"
+          }
+        ],
+        "influencia": {
+          "umbral_cook": 4.450477313691893e-05,
+          "n_cook_superior": 5016,
+          "max_cook": 0.01244932659765512,
+          "fila_max_cook": 4638,
+          "max_leverage": 0.3338631922368752,
+          "observaciones_eliminadas": 0
+        },
+        "predicciones_ajuste": {
+          "min": -5.78527425534236,
+          "max": 58.478768296109543,
+          "n_negativas": 7071,
+          "n_fuera_0_100": 7071
+        }
+      },
+      "validacion_no_consultada_para_definir_especificaciones": true,
+      "prueba_consultada": false
+    },
+    "favorable": {
+      "factor_consumo": 0.95,
+      "n_ajuste": 89580,
+      "n_validacion": 5736,
+      "tipos_validacion": {
+        "Casas": 5736
+      },
+      "familias": {
+        "avance_acumulado": ["avance_observado_pct", "brecha_avance_pct"],
+        "presupuesto_del_periodo": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+        "programacion_y_calendario": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo"],
+        "estructura_presupuestaria": ["precio_unitario_referencia", "importe_referencia", "clasificacion_oficial", "unidad_material", "tipologia_id"],
+        "compra_del_mismo_periodo": "cantidad_comprada_periodo",
+        "historial_de_abastecimiento": ["cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"]
+      },
+      "filas_validacion_con_categorias_soportadas": 5730,
+      "especificaciones": {
+        "completo_32": {
+          "terminos": ["avance_observado_pct", "presupuesto_pct_periodo", "cantidad_presupuestada_periodo", "cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "brecha_avance_pct", "movimientos_no_recepcion_previos"],
+          "n_terminos": 32,
+          "n_coeficientes": 181,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 2.7212409692341,
+              "MAE": 1.625283250981604,
+              "R2": 0.9540167470953624,
+              "R2_ajustado": 0.9539241623290582
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 2.845796630408549,
+              "MAE": 1.984124272299217,
+              "R2": 0.9677356941823837,
+              "R2_ajustado": 0.9666495570873452
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 2.864464563469754,
+              "MAE": 1.710824659813236,
+              "R2": 0.9540167326596548,
+              "R2_ajustado": 0.953924147864285
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 3.010040896139741,
+              "MAE": 2.104489424049595,
+              "R2": 0.9673752761867143,
+              "R2_ajustado": 0.9663169863531602
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.999999999999994,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.415363512243069e-06
+          }
+        },
+        "sin_avance_acumulado": {
+          "terminos": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo", "cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 30,
+          "n_coeficientes": 179,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 3.274562762021731,
+              "MAE": 2.002425540379478,
+              "R2": 0.9334156251741633,
+              "R2_ajustado": 0.9332830537407454
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 2.979211242452713,
+              "MAE": 2.243150164505942,
+              "R2": 0.964639597470075,
+              "R2_ajustado": 0.9634629005827453
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 3.446908522185483,
+              "MAE": 2.107816371030639,
+              "R2": 0.933415608599756,
+              "R2_ajustado": 0.9332830371333379
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 3.154130912036046,
+              "MAE": 2.373462929105524,
+              "R2": 0.9641770389488586,
+              "R2_ajustado": 0.9630283293348967
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999939,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.408735368542025e-06
+          }
+        },
+        "sin_avance_ni_presupuesto_periodo": {
+          "terminos": ["cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 28,
+          "n_coeficientes": 177,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.05816614882168,
+              "MAE": 7.99828032437361,
+              "R2": 0.3717922358574278,
+              "R2_ajustado": 0.3705555372400537
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 12.955424128926559,
+              "MAE": 10.456860225721256,
+              "R2": 0.331320707219557,
+              "R2_ajustado": 0.3093271442351881
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.587543046857739,
+              "MAE": 8.41924226913264,
+              "R2": 0.3717922394217883,
+              "R2_ajustado": 0.3705555408114311
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 13.683488258601567,
+              "MAE": 11.047611838143277,
+              "R2": 0.325789209228029,
+              "R2_ajustado": 0.3044203817157173
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999849,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.355053709055726e-06
+          }
+        },
+        "sin_curvas_ni_consumo_previo": {
+          "terminos": ["cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 27,
+          "n_coeficientes": 176,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.060252529881508,
+              "MAE": 7.999980662996001,
+              "R2": 0.3715315885983498,
+              "R2_ajustado": 0.3703014202390449
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 12.958041360860731,
+              "MAE": 10.453513036925761,
+              "R2": 0.3310505091069681,
+              "R2_ajustado": 0.3091771606566167
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.589739237392575,
+              "MAE": 8.421032099733843,
+              "R2": 0.3715315921640621,
+              "R2_ajustado": 0.3703014238117368
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 13.685192976294276,
+              "MAE": 11.043472731572253,
+              "R2": 0.3256212095724648,
+              "R2_ajustado": 0.3043723279871535
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999849,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.355044011818014e-06
+          }
+        },
+        "solo_avance_acumulado": {
+          "terminos": ["avance_observado_pct", "brecha_avance_pct"],
+          "n_terminos": 2,
+          "n_coeficientes": 3,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.912385855190674,
+              "MAE": 8.045904793074074,
+              "R2": 0.2605562937242302,
+              "R2_ajustado": 0.2605397840463826
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 15.444796788561815,
+              "MAE": 11.192804724721112,
+              "R2": 0.04966001801084718,
+              "R2_ajustado": 0.04931600353772903
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 11.486721827191175,
+              "MAE": 8.469373301181932,
+              "R2": 0.2605562767040897,
+              "R2_ajustado": 0.2605397670258621
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 16.333272238136008,
+              "MAE": 11.839676403182013,
+              "R2": 0.03938701465796579,
+              "R2_ajustado": 0.03905154652968146
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999999,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 4.001714529470183e-07
+          }
+        },
+        "solo_presupuesto_periodo": {
+          "terminos": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+          "n_terminos": 2,
+          "n_coeficientes": 3,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 3.548948982466519,
+              "MAE": 2.055524203551612,
+              "R2": 0.9217894749632362,
+              "R2_ajustado": 0.9217877287443399
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 3.063256115332011,
+              "MAE": 2.253946033486144,
+              "R2": 0.9626163912967569,
+              "R2_ajustado": 0.9626028587687195
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 3.735736151906512,
+              "MAE": 2.163709722347408,
+              "R2": 0.9217894555036815,
+              "R2_ajustado": 0.9217877092843507
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 3.240504588526466,
+              "MAE": 2.380120120936813,
+              "R2": 0.9621882016714675,
+              "R2_ajustado": 0.9621749969226187
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 1,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 4.024051211709319e-07
+          }
+        },
+        "solo_programacion_calendario": {
+          "terminos": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo"],
+          "n_terminos": 6,
+          "n_coeficientes": 17,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 11.565739369323691,
+              "MAE": 9.490138809044153,
+              "R2": 0.1693606682038371,
+              "R2_ajustado": 0.169212278474722
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 15.322187739020231,
+              "MAE": 12.657714716218869,
+              "R2": 0.06468874042043082,
+              "R2_ajustado": 0.06197326588708429
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 12.174462159420697,
+              "MAE": 9.989619537512946,
+              "R2": 0.1693606765723927,
+              "R2_ajustado": 0.1692122868447726
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 16.171491022718776,
+              "MAE": 13.350507064648443,
+              "R2": 0.0583225310174359,
+              "R2_ajustado": 0.05568524071396641
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.999999999999996,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 4.610411022275015e-07
+          }
+        },
+        "solo_estructura_presupuestaria": {
+          "terminos": ["precio_unitario_referencia", "importe_referencia", "clasificacion_oficial", "unidad_material", "tipologia_id"],
+          "n_terminos": 5,
+          "n_coeficientes": 142,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 12.484247496906068,
+              "MAE": 10.047111607611596,
+              "R2": 0.03218927930184334,
+              "R2_ajustado": 0.03066351495538611
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 16.249127086399522,
+              "MAE": 13.269517869134894,
+              "R2": -0.05190053161631991,
+              "R2_ajustado": -0.0794382172750463
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 13.141312844362268,
+              "MAE": 10.575906725864193,
+              "R2": 0.03218928155494061,
+              "R2_ajustado": 0.03066351721203542
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 17.133633324123824,
+              "MAE": 13.971889231636856,
+              "R2": -0.05706328348182654,
+              "R2_ajustado": -0.08373578222394129
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999998687,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.167246200190345e-06
+          }
+        },
+        "solo_compra_mismo_periodo": {
+          "terminos": "cantidad_comprada_periodo",
+          "n_terminos": 1,
+          "n_coeficientes": 2,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 12.679317517980154,
+              "MAE": 10.045739163002406,
+              "R2": 0.001708336989043158,
+              "R2_ajustado": 0.001697192604674047
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 16.839357995402224,
+              "MAE": 13.712730757461941,
+              "R2": -0.1297065939100448,
+              "R2_ajustado": -0.1299110286899778
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 13.346649718804731,
+              "MAE": 10.574462037281039,
+              "R2": 0.001708337068872301,
+              "R2_ajustado": 0.001697192684504079
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 17.775387183022133,
+              "MAE": 14.459146977704185,
+              "R2": -0.1377325677174994,
+              "R2_ajustado": -0.1379311942132602
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999992,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.238528428757488e-08
+          }
+        },
+        "solo_historial_abastecimiento": {
+          "terminos": ["cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 16,
+          "n_coeficientes": 19,
+          "respuesta": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 10.976795646732558,
+              "MAE": 8.229018393603335,
+              "R2": 0.2518014760729059,
+              "R2_ajustado": 0.2516511028811071
+            },
+            "validacion": {
+              "n": 5528,
+              "cobertura_con_respuesta": 0.9989157932779184,
+              "RMSE": 14.224205414324,
+              "MAE": 11.090897619108766,
+              "R2": 0.1939339410851318,
+              "R2_ajustado": 0.191300216441736
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 89580,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 11.554521534048428,
+              "MAE": 8.662124335116486,
+              "R2": 0.251801468301615,
+              "R2_ajustado": 0.2516510951082543
+            },
+            "validacion": {
+              "n": 5730,
+              "cobertura_con_respuesta": 0.9989539748953975,
+              "RMSE": 15.041970110156507,
+              "MAE": 11.728492935593277,
+              "R2": 0.1852741535867104,
+              "R2_ajustado": 0.1827062906493194
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999973,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 5.176480059108125e-07
+          }
+        }
+      },
+      "diagnosticos_completo_32": {
+        "reset": {
+          "metodo": "Ramsey RESET, F parcial clasica",
+          "H0": "Los terminos adicionales no aportan al modelo",
+          "estadistico": 190.200931268761,
+          "df1": 2,
+          "df2": 89397,
+          "p": 3.732799035088115e-83,
+          "potencias": [2, 3],
+          "normalizacion": "Potencias de fitted centrado y escalado; mismo espacio ampliado con intercepto y fitted en X"
+        },
+        "bp": {
+          "metodo": "Breusch-Pagan studentizado de Koenker",
+          "H0": "Varianza de errores constante",
+          "estadistico": 28479.846931300934,
+          "df": 180,
+          "p": 0,
+          "n": 89580
+        },
+        "shapiro": {
+          "metodo": "Shapiro-Wilk sobre muestra aleatoria reproducible de residuos",
+          "H0": "Normalidad",
+          "W": 0.8345881854127176,
+          "p": 4.688027834435749e-58,
+          "n": 5000,
+          "semilla": 20261201
+        },
+        "gvif": [
+          {
+            "variable": "avance_observado_pct",
+            "Df": 1,
+            "GVIF": 10.193847845865513,
+            "GVIF_ajustado": 3.192780582167449,
+            "VIF_si_1_df": 10.193847845865513
+          },
+          {
+            "variable": "presupuesto_pct_periodo",
+            "Df": 1,
+            "GVIF": 2.370681288245694,
+            "GVIF_ajustado": 1.539701688070028,
+            "VIF_si_1_df": 2.370681288245694
+          },
+          {
+            "variable": "cantidad_presupuestada_periodo",
+            "Df": 1,
+            "GVIF": 3.116422691032917,
+            "GVIF_ajustado": 1.765339256639618,
+            "VIF_si_1_df": 3.116422691032917
+          },
+          {
+            "variable": "cantidad_comprada_periodo",
+            "Df": 1,
+            "GVIF": 1.072928839004733,
+            "GVIF_ajustado": 1.035822783590288,
+            "VIF_si_1_df": 1.072928839004733
+          },
+          {
+            "variable": "precio_unitario_referencia",
+            "Df": 1,
+            "GVIF": 1.121546924570277,
+            "GVIF_ajustado": 1.059031125402024,
+            "VIF_si_1_df": 1.121546924570277
+          },
+          {
+            "variable": "importe_referencia",
+            "Df": 1,
+            "GVIF": 11.94648761303184,
+            "GVIF_ajustado": 3.456369137264109,
+            "VIF_si_1_df": 11.94648761303184
+          },
+          {
+            "variable": "duracion_plan_dias",
+            "Df": 1,
+            "GVIF": 19.872002492675044,
+            "GVIF_ajustado": 4.457802428627255,
+            "VIF_si_1_df": 19.872002492675044
+          },
+          {
+            "variable": "peso_actividad",
+            "Df": 1,
+            "GVIF": 15.856975356618724,
+            "GVIF_ajustado": 3.982081786781723,
+            "VIF_si_1_df": 15.856975356618724
+          },
+          {
+            "variable": "n_predecesoras",
+            "Df": 1,
+            "GVIF": 2.436061117978098,
+            "GVIF_ajustado": 1.560788620530691,
+            "VIF_si_1_df": 2.436061117978098
+          },
+          {
+            "variable": "dias_desde_inicio_actividad",
+            "Df": 1,
+            "GVIF": 14.929236089349235,
+            "GVIF_ajustado": 3.863836964643984,
+            "VIF_si_1_df": 14.929236089349235
+          },
+          {
+            "variable": "tiempo_serie_dias",
+            "Df": 1,
+            "GVIF": 2.137514268959383,
+            "GVIF_ajustado": 1.462024031594345,
+            "VIF_si_1_df": 2.137514268959383
+          },
+          {
+            "variable": "mes_periodo",
+            "Df": 11,
+            "GVIF": 13.131455877751758,
+            "GVIF_ajustado": 1.12417106699318,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "clasificacion_oficial",
+            "Df": 2,
+            "GVIF": 6.770540895618644,
+            "GVIF_ajustado": 1.613079758013307,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "unidad_material",
+            "Df": 22,
+            "GVIF": 30.540816799559007,
+            "GVIF_ajustado": 1.08080485642509,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "tipologia_id",
+            "Df": 115,
+            "GVIF": 342.3915115110114,
+            "GVIF_ajustado": 1.025698369569224,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "cantidad_ordenada_acumulada",
+            "Df": 1,
+            "GVIF": 6.157776249423396,
+            "GVIF_ajustado": 2.481486701439965,
+            "VIF_si_1_df": 6.157776249423396
+          },
+          {
+            "variable": "valor_orden_acumulado",
+            "Df": 1,
+            "GVIF": 11.686240598478893,
+            "GVIF_ajustado": 3.418514384711419,
+            "VIF_si_1_df": 11.686240598478893
+          },
+          {
+            "variable": "plazo_comprometido_promedio",
+            "Df": 1,
+            "GVIF": 3.994092607846671,
+            "GVIF_ajustado": 1.998522606288623,
+            "VIF_si_1_df": 3.994092607846671
+          },
+          {
+            "variable": "ordenes_previas",
+            "Df": 1,
+            "GVIF": 5.500838126179466,
+            "GVIF_ajustado": 2.345386562206637,
+            "VIF_si_1_df": 5.500838126179466
+          },
+          {
+            "variable": "cantidad_recibida_acumulada",
+            "Df": 1,
+            "GVIF": 5.142388114413308,
+            "GVIF_ajustado": 2.267683424645801,
+            "VIF_si_1_df": 5.142388114413308
+          },
+          {
+            "variable": "lead_time_promedio_previo",
+            "Df": 1,
+            "GVIF": 3.029991724558931,
+            "GVIF_ajustado": 1.74068714149296,
+            "VIF_si_1_df": 3.029991724558931
+          },
+          {
+            "variable": "proporcion_entregas_parciales_previas",
+            "Df": 1,
+            "GVIF": 1.655820381349258,
+            "GVIF_ajustado": 1.286786843789311,
+            "VIF_si_1_df": 1.655820381349258
+          },
+          {
+            "variable": "recepciones_previas",
+            "Df": 1,
+            "GVIF": 17.250838443074535,
+            "GVIF_ajustado": 4.153412866917343,
+            "VIF_si_1_df": 17.250838443074535
+          },
+          {
+            "variable": "dias_desde_ultima_recepcion",
+            "Df": 1,
+            "GVIF": 2.128278159218287,
+            "GVIF_ajustado": 1.458861939738743,
+            "VIF_si_1_df": 2.128278159218287
+          },
+          {
+            "variable": "saldo_stock_previo",
+            "Df": 1,
+            "GVIF": 17.556315226979603,
+            "GVIF_ajustado": 4.190025683331738,
+            "VIF_si_1_df": 17.556315226979603
+          },
+          {
+            "variable": "consumo_proxy_28d_previo",
+            "Df": 1,
+            "GVIF": 3.629525829611812,
+            "GVIF_ajustado": 1.905131446806706,
+            "VIF_si_1_df": 3.629525829611812
+          },
+          {
+            "variable": "entradas_bodega_28d_previas",
+            "Df": 1,
+            "GVIF": 8.550707257469965,
+            "GVIF_ajustado": 2.924159239417369,
+            "VIF_si_1_df": 8.550707257469965
+          },
+          {
+            "variable": "movimientos_28d",
+            "Df": 1,
+            "GVIF": 3.732345512313824,
+            "GVIF_ajustado": 1.931927926273085,
+            "VIF_si_1_df": 3.732345512313824
+          },
+          {
+            "variable": "tipo_movimiento_previo",
+            "Df": 3,
+            "GVIF": 12.135451416588326,
+            "GVIF_ajustado": 1.515918975684458,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "dias_desde_ultimo_movimiento",
+            "Df": 1,
+            "GVIF": 3.331347156104416,
+            "GVIF_ajustado": 1.825197840264013,
+            "VIF_si_1_df": 3.331347156104416
+          },
+          {
+            "variable": "brecha_avance_pct",
+            "Df": 1,
+            "GVIF": 1.758273750232363,
+            "GVIF_ajustado": 1.325999151671057,
+            "VIF_si_1_df": 1.758273750232363
+          },
+          {
+            "variable": "movimientos_no_recepcion_previos",
+            "Df": 1,
+            "GVIF": 17.749133625527531,
+            "GVIF_ajustado": 4.21297206560019,
+            "VIF_si_1_df": 17.749133625527531
+          }
+        ],
+        "temporal": {
+          "metodo": "Correlacion descriptiva por serie; solo semanas consecutivas",
+          "prueba_formal": false,
+          "resumen": {
+            "series_totales": 13570,
+            "series_con_al_menos_dos_filas": 13557,
+            "series_con_correlacion": 11392,
+            "pares": 64217,
+            "saltos_excluidos": 11793,
+            "mediana_r": 0.5198868294420725,
+            "mediana_abs_r": 0.5751871632166714,
+            "proporcion_abs_r_mayor_020": 0.781688904494382
+          }
+        },
+        "por_proyecto": [
+          {
+            "proyecto_id": "PRY-001",
+            "n": 204,
+            "media_residuo": -0.06069178727942754,
+            "mediana_residuo": -0.01081015483110771,
+            "rmse": 1.645442050143269,
+            "_row": "PRY-001"
+          },
+          {
+            "proyecto_id": "PRY-002",
+            "n": 6325,
+            "media_residuo": 0.09235646031248672,
+            "mediana_residuo": -0.07877660480604221,
+            "rmse": 3.647270978902593,
+            "_row": "PRY-002"
+          },
+          {
+            "proyecto_id": "PRY-003",
+            "n": 15329,
+            "media_residuo": -0.001242048996408757,
+            "mediana_residuo": -0.133331178008383,
+            "rmse": 1.959890829025003,
+            "_row": "PRY-003"
+          },
+          {
+            "proyecto_id": "PRY-004",
+            "n": 15692,
+            "media_residuo": -0.03601295197620159,
+            "mediana_residuo": -0.1498233737057252,
+            "rmse": 1.685619382376386,
+            "_row": "PRY-004"
+          },
+          {
+            "proyecto_id": "PRY-005",
+            "n": 14845,
+            "media_residuo": -0.1822682658385095,
+            "mediana_residuo": 0.207344236079936,
+            "rmse": 3.571973459837399,
+            "_row": "PRY-005"
+          },
+          {
+            "proyecto_id": "PRY-006",
+            "n": 12667,
+            "media_residuo": 0.213607989766533,
+            "mediana_residuo": -0.06115147692190535,
+            "rmse": 3.288026707711418,
+            "_row": "PRY-006"
+          },
+          {
+            "proyecto_id": "PRY-007",
+            "n": 6646,
+            "media_residuo": -0.2996329091057849,
+            "mediana_residuo": -0.002792744153105489,
+            "rmse": 1.593690457808886,
+            "_row": "PRY-007"
+          },
+          {
+            "proyecto_id": "PRY-008",
+            "n": 12772,
+            "media_residuo": 0.1550083227387432,
+            "mediana_residuo": 0.3381341886975142,
+            "rmse": 3.164451885676277,
+            "_row": "PRY-008"
+          },
+          {
+            "proyecto_id": "PRY-009",
+            "n": 5100,
+            "media_residuo": 0.00470100794172546,
+            "mediana_residuo": -0.1431895460850037,
+            "rmse": 0.8931018003548651,
+            "_row": "PRY-009"
+          }
+        ],
+        "influencia": {
+          "umbral_cook": 4.465282429113641e-05,
+          "n_cook_superior": 4615,
+          "max_cook": 0.006072577370475037,
+          "fila_max_cook": 47425,
+          "max_leverage": 0.2520065831356674,
+          "observaciones_eliminadas": 0
+        },
+        "predicciones_ajuste": {
+          "min": -3.36018536320297,
+          "max": 65.333526360274945,
+          "n_negativas": 6289,
+          "n_fuera_0_100": 6289
+        }
+      },
+      "validacion_no_consultada_para_definir_especificaciones": true,
+      "prueba_consultada": false
+    },
+    "adverso": {
+      "factor_consumo": 1.05,
+      "n_ajuste": 94806,
+      "n_validacion": 8739,
+      "tipos_validacion": {
+        "Casas": 8739
+      },
+      "familias": {
+        "avance_acumulado": ["avance_observado_pct", "brecha_avance_pct"],
+        "presupuesto_del_periodo": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+        "programacion_y_calendario": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo"],
+        "estructura_presupuestaria": ["precio_unitario_referencia", "importe_referencia", "clasificacion_oficial", "unidad_material", "tipologia_id"],
+        "compra_del_mismo_periodo": "cantidad_comprada_periodo",
+        "historial_de_abastecimiento": ["cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"]
+      },
+      "filas_validacion_con_categorias_soportadas": 8729,
+      "especificaciones": {
+        "completo_32": {
+          "terminos": ["avance_observado_pct", "presupuesto_pct_periodo", "cantidad_presupuestada_periodo", "cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "brecha_avance_pct", "movimientos_no_recepcion_previos"],
+          "n_terminos": 32,
+          "n_coeficientes": 181,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 5.175025945500322,
+              "MAE": 3.686995668942009,
+              "R2": 0.6899663004548016,
+              "R2_ajustado": 0.6893765401808979
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 7.030421289073696,
+              "MAE": 5.348880262118587,
+              "R2": 0.6118584879381764,
+              "R2_ajustado": 0.6003257259422821
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 4.928596329398572,
+              "MAE": 3.511424748825244,
+              "R2": 0.6899662819311364,
+              "R2_ajustado": 0.6893765216219961
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 6.776718868229167,
+              "MAE": 5.160778071815986,
+              "R2": 0.5980043708617901,
+              "R2_ajustado": 0.589539324857476
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999292,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.908050980400053e-06
+          }
+        },
+        "sin_avance_acumulado": {
+          "terminos": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo", "cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 30,
+          "n_coeficientes": 179,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 6.787710990182038,
+              "MAE": 5.260775052033128,
+              "R2": 0.4666276175196371,
+              "R2_ajustado": 0.4656243067935071
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 9.071921482918455,
+              "MAE": 7.585272865008689,
+              "R2": 0.3537121993764222,
+              "R2_ajustado": 0.3347288283350035
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 6.464486921504323,
+              "MAE": 5.010261990613736,
+              "R2": 0.4666275833593296,
+              "R2_ajustado": 0.4656242725689417
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 8.763892705777662,
+              "MAE": 7.368464382643344,
+              "R2": 0.3276792792311204,
+              "R2_ajustado": 0.313682426798739
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999998965,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.892733076100227e-06
+          }
+        },
+        "sin_avance_ni_presupuesto_periodo": {
+          "terminos": ["cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 28,
+          "n_coeficientes": 177,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.649348173336247,
+              "MAE": 5.944017407167627,
+              "R2": 0.3226194884566774,
+              "R2_ajustado": 0.3213596318584716
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 10.023874122982878,
+              "MAE": 7.724946330456166,
+              "R2": 0.2109607610316859,
+              "R2_ajustado": 0.1880523304710751
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.28509361870132,
+              "MAE": 5.660969403239566,
+              "R2": 0.3226194780703127,
+              "R2_ajustado": 0.3213596214527892
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 9.640222846979984,
+              "MAE": 7.492914699068606,
+              "R2": 0.1865019072617156,
+              "R2_ajustado": 0.1697601317329576
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999998511,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.880894707881421e-06
+          }
+        },
+        "sin_curvas_ni_consumo_previo": {
+          "terminos": ["cantidad_comprada_periodo", "precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 27,
+          "n_coeficientes": 176,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.64960840352034,
+              "MAE": 5.943988319336327,
+              "R2": 0.3225733988161869,
+              "R2_ajustado": 0.3213206284980302
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 10.024890401390955,
+              "MAE": 7.726966066051435,
+              "R2": 0.2108007581861497,
+              "R2_ajustado": 0.1880216278352634
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.285341457088942,
+              "MAE": 5.660941695318202,
+              "R2": 0.3225733884081075,
+              "R2_ajustado": 0.321320618070703
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 9.64018017084558,
+              "MAE": 7.493805535698771,
+              "R2": 0.1865091097668133,
+              "R2_ajustado": 0.1698645516245465
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999998511,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.880853431663968e-06
+          }
+        },
+        "solo_avance_acumulado": {
+          "terminos": ["avance_observado_pct", "brecha_avance_pct"],
+          "n_terminos": 2,
+          "n_coeficientes": 3,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.012975289358768,
+              "MAE": 4.809601124411757,
+              "R2": 0.430638028150693,
+              "R2_ajustado": 0.4306260166748568
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 9.402804018483803,
+              "MAE": 7.342228422618904,
+              "R2": 0.3057079998560854,
+              "R2_ajustado": 0.3054853276302536
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 6.67902421926246,
+              "MAE": 4.580572399306288,
+              "R2": 0.4306380153492323,
+              "R2_ajustado": 0.430626003873126
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 9.033502550361632,
+              "MAE": 7.104383230173842,
+              "R2": 0.285676833041682,
+              "R2_ajustado": 0.285513110106326
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999998,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 6.385309621002858e-08
+          }
+        },
+        "solo_presupuesto_periodo": {
+          "terminos": ["presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+          "n_terminos": 2,
+          "n_coeficientes": 3,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.790598725824792,
+              "MAE": 6.30751519355687,
+              "R2": 0.297371906119,
+              "R2_ajustado": 0.2973570832105713
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 9.955473891736165,
+              "MAE": 8.332172178354549,
+              "R2": 0.2216924054532383,
+              "R2_ajustado": 0.2214427878796184
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.419618081065757,
+              "MAE": 6.007157118785725,
+              "R2": 0.2973718717769193,
+              "R2_ajustado": 0.2973570488677661
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 9.559758767424874,
+              "MAE": 7.97621057119679,
+              "R2": 0.2000252873002654,
+              "R2_ajustado": 0.1998419330227729
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 1,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.496852820334029e-07
+          }
+        },
+        "solo_programacion_calendario": {
+          "terminos": ["duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo"],
+          "n_terminos": 6,
+          "n_coeficientes": 17,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 8.541849183662615,
+              "MAE": 6.855292299452555,
+              "R2": 0.1553288947206469,
+              "R2_ajustado": 0.1551863176527966
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 11.139861535430022,
+              "MAE": 8.779931566945093,
+              "R2": 0.02548847827592504,
+              "R2_ajustado": 0.02298250200662499
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 8.135094559304255,
+              "MAE": 6.528850118789995,
+              "R2": 0.1553288891717315,
+              "R2_ajustado": 0.1551863121029444
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 10.703195485863326,
+              "MAE": 8.491373357597988,
+              "R2": -0.002788413893923591,
+              "R2_ajustado": -0.004630082238999744
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999597,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 1.040162892625357e-06
+          }
+        },
+        "solo_estructura_presupuestaria": {
+          "terminos": ["precio_unitario_referencia", "importe_referencia", "clasificacion_oficial", "unidad_material", "tipologia_id"],
+          "n_terminos": 5,
+          "n_coeficientes": 142,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.234534632289355,
+              "MAE": 7.52982233142011,
+              "R2": 0.01278017446490043,
+              "R2_ajustado": 0.01130973168411309
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 11.509445059400202,
+              "MAE": 9.139201300255017,
+              "R2": -0.04024625506568014,
+              "R2_ajustado": -0.06430312269964134
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 8.794794965693843,
+              "MAE": 7.171259357499681,
+              "R2": 0.01278017446215651,
+              "R2_ajustado": 0.01130973168136518
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 10.948724739868682,
+              "MAE": 8.665718481333533,
+              "R2": -0.04932366428069201,
+              "R2_ajustado": -0.06655373725886582
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999968154,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.651765058253057e-06
+          }
+        },
+        "solo_compra_mismo_periodo": {
+          "terminos": "cantidad_comprada_periodo",
+          "n_terminos": 1,
+          "n_coeficientes": 2,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 9.285784969020535,
+              "MAE": 7.522742551201547,
+              "R2": 0.001791911611627506,
+              "R2_ajustado": 0.001781382434711043
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 11.711530446981218,
+              "MAE": 9.260207218935092,
+              "R2": -0.07709670244075006,
+              "R2_ajustado": -0.07726939711806935
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 8.843604810714357,
+              "MAE": 7.164516730117828,
+              "R2": 0.001791911590148798,
+              "R2_ajustado": 0.001781382413232113
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 11.160768749597541,
+              "MAE": 8.803874224571183,
+              "R2": -0.09036175940843605,
+              "R2_ajustado": -0.09048670059778052
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 1,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 2.957142832466512e-08
+          }
+        },
+        "solo_historial_abastecimiento": {
+          "terminos": ["cantidad_ordenada_acumulada", "valor_orden_acumulado", "plazo_comprometido_promedio", "ordenes_previas", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento", "movimientos_no_recepcion_previos"],
+          "n_terminos": 16,
+          "n_coeficientes": 19,
+          "respuesta": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 8.081432659155672,
+              "MAE": 6.131366016031929,
+              "R2": 0.2439325237534421,
+              "R2_ajustado": 0.2437889469488967
+            },
+            "validacion": {
+              "n": 6239,
+              "cobertura_con_respuesta": 0.9985595390524968,
+              "RMSE": 10.650663203068939,
+              "MAE": 8.133049026693044,
+              "R2": 0.1091990001063199,
+              "R2_ajustado": 0.106621119399232
+            }
+          },
+          "avance_incremental": {
+            "ajuste": {
+              "n": 94806,
+              "cobertura_con_respuesta": 1,
+              "RMSE": 7.696602646181566,
+              "MAE": 5.839396441142955,
+              "R2": 0.2439325147987323,
+              "R2_ajustado": 0.2437889379924865
+            },
+            "validacion": {
+              "n": 8729,
+              "cobertura_con_respuesta": 0.9988557043139947,
+              "RMSE": 10.230962940418737,
+              "MAE": 7.853800375026807,
+              "R2": 0.08374698770229472,
+              "R2_ajustado": 0.08185346827389528
+            }
+          },
+          "predicciones_acopladas": {
+            "cor_ajuste": 0.9999999999999949,
+            "cor_validacion": null,
+            "RMSE_py_menos_k_px": 4.676889922109111e-07
+          }
+        }
+      },
+      "diagnosticos_completo_32": {
+        "reset": {
+          "metodo": "Ramsey RESET, F parcial clasica",
+          "H0": "Los terminos adicionales no aportan al modelo",
+          "estadistico": 2211.7479292542566,
+          "df1": 2,
+          "df2": 94623,
+          "p": 0,
+          "potencias": [2, 3],
+          "normalizacion": "Potencias de fitted centrado y escalado; mismo espacio ampliado con intercepto y fitted en X"
+        },
+        "bp": {
+          "metodo": "Breusch-Pagan studentizado de Koenker",
+          "H0": "Varianza de errores constante",
+          "estadistico": 37485.340410019009,
+          "df": 180,
+          "p": 0,
+          "n": 94806
+        },
+        "shapiro": {
+          "metodo": "Shapiro-Wilk sobre muestra aleatoria reproducible de residuos",
+          "H0": "Normalidad",
+          "W": 0.9680635936202315,
+          "p": 6.092957843964572e-32,
+          "n": 5000,
+          "semilla": 20261201
+        },
+        "gvif": [
+          {
+            "variable": "avance_observado_pct",
+            "Df": 1,
+            "GVIF": 7.885070062098385,
+            "GVIF_ajustado": 2.808036691729363,
+            "VIF_si_1_df": 7.885070062098385
+          },
+          {
+            "variable": "presupuesto_pct_periodo",
+            "Df": 1,
+            "GVIF": 2.264249856048397,
+            "GVIF_ajustado": 1.504742455056146,
+            "VIF_si_1_df": 2.264249856048397
+          },
+          {
+            "variable": "cantidad_presupuestada_periodo",
+            "Df": 1,
+            "GVIF": 2.648573982414985,
+            "GVIF_ajustado": 1.627444002850785,
+            "VIF_si_1_df": 2.648573982414985
+          },
+          {
+            "variable": "cantidad_comprada_periodo",
+            "Df": 1,
+            "GVIF": 1.041218318127079,
+            "GVIF_ajustado": 1.020401057490181,
+            "VIF_si_1_df": 1.041218318127079
+          },
+          {
+            "variable": "precio_unitario_referencia",
+            "Df": 1,
+            "GVIF": 1.114278306060257,
+            "GVIF_ajustado": 1.055593816797094,
+            "VIF_si_1_df": 1.114278306060257
+          },
+          {
+            "variable": "importe_referencia",
+            "Df": 1,
+            "GVIF": 11.374389617110065,
+            "GVIF_ajustado": 3.372593900414051,
+            "VIF_si_1_df": 11.374389617110065
+          },
+          {
+            "variable": "duracion_plan_dias",
+            "Df": 1,
+            "GVIF": 17.847149283707473,
+            "GVIF_ajustado": 4.224588652603644,
+            "VIF_si_1_df": 17.847149283707473
+          },
+          {
+            "variable": "peso_actividad",
+            "Df": 1,
+            "GVIF": 15.4525149863897,
+            "GVIF_ajustado": 3.930968708396151,
+            "VIF_si_1_df": 15.4525149863897
+          },
+          {
+            "variable": "n_predecesoras",
+            "Df": 1,
+            "GVIF": 2.19552933472285,
+            "GVIF_ajustado": 1.481731870050331,
+            "VIF_si_1_df": 2.19552933472285
+          },
+          {
+            "variable": "dias_desde_inicio_actividad",
+            "Df": 1,
+            "GVIF": 13.100328293969518,
+            "GVIF_ajustado": 3.619437565972028,
+            "VIF_si_1_df": 13.100328293969518
+          },
+          {
+            "variable": "tiempo_serie_dias",
+            "Df": 1,
+            "GVIF": 2.169264902694823,
+            "GVIF_ajustado": 1.472842456848262,
+            "VIF_si_1_df": 2.169264902694823
+          },
+          {
+            "variable": "mes_periodo",
+            "Df": 11,
+            "GVIF": 7.767819240905971,
+            "GVIF_ajustado": 1.097660766077338,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "clasificacion_oficial",
+            "Df": 2,
+            "GVIF": 5.483368873360551,
+            "GVIF_ajustado": 1.53024815872398,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "unidad_material",
+            "Df": 22,
+            "GVIF": 28.715939012994546,
+            "GVIF_ajustado": 1.079292501087672,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "tipologia_id",
+            "Df": 115,
+            "GVIF": 216.63826708243715,
+            "GVIF_ajustado": 1.023659144296692,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "cantidad_ordenada_acumulada",
+            "Df": 1,
+            "GVIF": 3.462615259382175,
+            "GVIF_ajustado": 1.860810377062148,
+            "VIF_si_1_df": 3.462615259382175
+          },
+          {
+            "variable": "valor_orden_acumulado",
+            "Df": 1,
+            "GVIF": 11.187813342555016,
+            "GVIF_ajustado": 3.344818880381271,
+            "VIF_si_1_df": 11.187813342555016
+          },
+          {
+            "variable": "plazo_comprometido_promedio",
+            "Df": 1,
+            "GVIF": 3.809598498959019,
+            "GVIF_ajustado": 1.951819279277418,
+            "VIF_si_1_df": 3.809598498959019
+          },
+          {
+            "variable": "ordenes_previas",
+            "Df": 1,
+            "GVIF": 5.807660349608742,
+            "GVIF_ajustado": 2.409908784499684,
+            "VIF_si_1_df": 5.807660349608742
+          },
+          {
+            "variable": "cantidad_recibida_acumulada",
+            "Df": 1,
+            "GVIF": 3.506266098143223,
+            "GVIF_ajustado": 1.872502629675917,
+            "VIF_si_1_df": 3.506266098143223
+          },
+          {
+            "variable": "lead_time_promedio_previo",
+            "Df": 1,
+            "GVIF": 4.403625584793315,
+            "GVIF_ajustado": 2.098481733252238,
+            "VIF_si_1_df": 4.403625584793315
+          },
+          {
+            "variable": "proporcion_entregas_parciales_previas",
+            "Df": 1,
+            "GVIF": 1.955655157777723,
+            "GVIF_ajustado": 1.398447409728991,
+            "VIF_si_1_df": 1.955655157777723
+          },
+          {
+            "variable": "recepciones_previas",
+            "Df": 1,
+            "GVIF": 16.887116135472475,
+            "GVIF_ajustado": 4.109393645718608,
+            "VIF_si_1_df": 16.887116135472475
+          },
+          {
+            "variable": "dias_desde_ultima_recepcion",
+            "Df": 1,
+            "GVIF": 2.135393744730965,
+            "GVIF_ajustado": 1.461298650081825,
+            "VIF_si_1_df": 2.135393744730965
+          },
+          {
+            "variable": "saldo_stock_previo",
+            "Df": 1,
+            "GVIF": 10.921686544115023,
+            "GVIF_ajustado": 3.304797504252722,
+            "VIF_si_1_df": 10.921686544115023
+          },
+          {
+            "variable": "consumo_proxy_28d_previo",
+            "Df": 1,
+            "GVIF": 2.952401938908935,
+            "GVIF_ajustado": 1.718255492908123,
+            "VIF_si_1_df": 2.952401938908935
+          },
+          {
+            "variable": "entradas_bodega_28d_previas",
+            "Df": 1,
+            "GVIF": 4.753538734145312,
+            "GVIF_ajustado": 2.180261161912791,
+            "VIF_si_1_df": 4.753538734145312
+          },
+          {
+            "variable": "movimientos_28d",
+            "Df": 1,
+            "GVIF": 3.491113988018955,
+            "GVIF_ajustado": 1.868452297496234,
+            "VIF_si_1_df": 3.491113988018955
+          },
+          {
+            "variable": "tipo_movimiento_previo",
+            "Df": 3,
+            "GVIF": 16.316505314277112,
+            "GVIF_ajustado": 1.592591980324673,
+            "VIF_si_1_df": null
+          },
+          {
+            "variable": "dias_desde_ultimo_movimiento",
+            "Df": 1,
+            "GVIF": 2.817322264388163,
+            "GVIF_ajustado": 1.6784880888431,
+            "VIF_si_1_df": 2.817322264388163
+          },
+          {
+            "variable": "brecha_avance_pct",
+            "Df": 1,
+            "GVIF": 2.181399052491659,
+            "GVIF_ajustado": 1.476956008989996,
+            "VIF_si_1_df": 2.181399052491659
+          },
+          {
+            "variable": "movimientos_no_recepcion_previos",
+            "Df": 1,
+            "GVIF": 15.538263131945813,
+            "GVIF_ajustado": 3.941860364338876,
+            "VIF_si_1_df": 15.538263131945813
+          }
+        ],
+        "temporal": {
+          "metodo": "Correlacion descriptiva por serie; solo semanas consecutivas",
+          "prueba_formal": false,
+          "resumen": {
+            "series_totales": 14112,
+            "series_con_al_menos_dos_filas": 13548,
+            "series_con_correlacion": 8983,
+            "pares": 49826,
+            "saltos_excluidos": 30868,
+            "mediana_r": 0.5724277068616168,
+            "mediana_abs_r": 0.6022409760212851,
+            "proporcion_abs_r_mayor_020": 0.8628520538795502
+          }
+        },
+        "por_proyecto": [
+          {
+            "proyecto_id": "PRY-001",
+            "n": 244,
+            "media_residuo": 0.6613220149372012,
+            "mediana_residuo": 1.321779262530612,
+            "rmse": 4.690789519419988,
+            "_row": "PRY-001"
+          },
+          {
+            "proyecto_id": "PRY-002",
+            "n": 6664,
+            "media_residuo": 0.2071032884988497,
+            "mediana_residuo": 1.470562532110189,
+            "rmse": 5.241565595147633,
+            "_row": "PRY-002"
+          },
+          {
+            "proyecto_id": "PRY-003",
+            "n": 14519,
+            "media_residuo": 0.1757294868485068,
+            "mediana_residuo": 0.5826182132540563,
+            "rmse": 5.326437169974943,
+            "_row": "PRY-003"
+          },
+          {
+            "proyecto_id": "PRY-004",
+            "n": 17703,
+            "media_residuo": -0.2220839820431305,
+            "mediana_residuo": 0.0524503686663119,
+            "rmse": 3.810583896530448,
+            "_row": "PRY-004"
+          },
+          {
+            "proyecto_id": "PRY-005",
+            "n": 17100,
+            "media_residuo": 0.1121609227828871,
+            "mediana_residuo": 0.3583990452543653,
+            "rmse": 6.495151841105165,
+            "_row": "PRY-005"
+          },
+          {
+            "proyecto_id": "PRY-006",
+            "n": 14478,
+            "media_residuo": -0.1324735308459501,
+            "mediana_residuo": 0.1280370715696186,
+            "rmse": 5.016954610338896,
+            "_row": "PRY-006"
+          },
+          {
+            "proyecto_id": "PRY-007",
+            "n": 6554,
+            "media_residuo": -0.2758862255725048,
+            "mediana_residuo": -0.1575267468468819,
+            "rmse": 2.965537047603354,
+            "_row": "PRY-007"
+          },
+          {
+            "proyecto_id": "PRY-008",
+            "n": 12759,
+            "media_residuo": 0.09729163486743944,
+            "mediana_residuo": -0.1131939425215913,
+            "rmse": 5.89155331766741,
+            "_row": "PRY-008"
+          },
+          {
+            "proyecto_id": "PRY-009",
+            "n": 4785,
+            "media_residuo": 0.0847339146256863,
+            "mediana_residuo": -0.2180472689294734,
+            "rmse": 4.461463940446879,
+            "_row": "PRY-009"
+          }
+        ],
+        "influencia": {
+          "umbral_cook": 4.219142248380904e-05,
+          "n_cook_superior": 4864,
+          "max_cook": 0.01636337716628945,
+          "fila_max_cook": 4234,
+          "max_leverage": 0.2517619214430707,
+          "observaciones_eliminadas": 0
+        },
+        "predicciones_ajuste": {
+          "min": -10.834066819155007,
+          "max": 35.683189973790974,
+          "n_negativas": 7631,
+          "n_fuera_0_100": 7631
+        }
+      },
+      "validacion_no_consultada_para_definir_especificaciones": true,
+      "prueba_consultada": false
+    }
+  },
+  "huellas_md5": {
+    "dashboard_u3Final.R": "37b01f46d1a1946422b345658bd1ed4d",
+    "src/simulacion/generar_bases.py": "3ed1e4fa38115215a70b0a18fbcb8fe4",
+    "src/eda/auditar_sensibilidad_sin_incremento_v4.R": "dc32f96252f5e497ccd8c8fd72a36442",
+    "config/modelado/tratamientos_provisionales_v4_unidades_v2.json": "54a14bf0ee0f09b98c543403f6d1b330",
+    "config/modelado/representacion_provisional_v4.json": "a8f2df442bec3ff1f41bc2426ef5ff0b",
+    "config/simulacion/escenarios.json": "e33c7e9bc324e0421e97456b58ccba45",
+    "outputs/modelado_v4/base_comun_unidades_v2/base.rds": "abc81a249092a60c4772be2d3df72642",
+    "outputs/modelado_v4/base_comun_unidades_v2/favorable.rds": "6e8c895b6b248c27bde665e8d9354b7e",
+    "outputs/modelado_v4/base_comun_unidades_v2/adverso.rds": "fd340c4f4692baf5648a35382edf5de6",
+    "outputs/modelado_v4/tratamientos_v4_unidades_v2/base/sensibilidad_sin_incremento/resultados.rds": "925fd583f9e47a9886c69b6439bfa6d8",
+    "outputs/modelado_v4/tratamientos_v4_unidades_v2/favorable/sensibilidad_sin_incremento/resultados.rds": "c7d3bfa0f6b9929e4c49e4c587d72561",
+    "outputs/modelado_v4/tratamientos_v4_unidades_v2/adverso/sensibilidad_sin_incremento/resultados.rds": "8218fbd7763a3bb7e01dba4ad1d2a71c"
+  },
+  "alcance": "Modelos auxiliares para comprender reconstruccion indirecta; no candidatos finales"
+}

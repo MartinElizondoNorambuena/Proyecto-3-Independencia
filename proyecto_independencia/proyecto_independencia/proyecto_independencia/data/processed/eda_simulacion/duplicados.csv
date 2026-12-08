@@ -1,0 +1,8 @@
+﻿base,filas,llave,filas_duplicadas,grupos_duplicados
+maestro_presupuesto,14622,proyecto_id + actividad_id + material_id + unidad_material,0,0
+programacion_obra,153,actividad_id,0,0
+avance_obra,2648,escenario_id + actividad_id + fecha_corte,0,0
+ordenes_compra,43866,escenario_id + orden_id + linea_id,0,0
+recepciones,55680,escenario_id + recepcion_id,0,0
+movimientos_bodega,314343,escenario_id + movimiento_id,0,0
+consumo_analitico,286173,escenario_id + proyecto_id + material_id + actividad_id + unidad_material + periodo,0,0

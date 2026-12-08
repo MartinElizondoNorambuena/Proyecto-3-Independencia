@@ -1,0 +1,92 @@
+[
+  {
+    "proyecto_id": "PRY-001",
+    "nombre": "Hacienda La Esmeralda - Edificio Hacienda IV",
+    "archivo_presto": "data/raw/Proyecto 03/Departamentos/Inmobilaria/Recursos_TALCA - HACIENDA LA ESMERALDA - EDIFICIO HACIENDA IV 87 DEPTOS.xlsx",
+    "clasificacion_original": "Departamentos\\Inmobilaria",
+    "clasificacion_propuesta": "Inmobiliaria",
+    "clasificacion_oficial": "Inmobiliaria",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación por correo electrónico de Constructora e Inmobiliaria Independencia, recibida el 2026-10-21: Hacienda La Esmeralda - Edificio Hacienda IV corresponde a Inmobiliario. Se normaliza como Inmobiliaria según el dominio oficial del Maestro."
+  },
+  {
+    "proyecto_id": "PRY-002",
+    "nombre": "Edificio Don Sebastián de Rauquén",
+    "archivo_presto": "data/raw/Proyecto 03/Departamentos/Social con deuda/Recursos_CURICO - EDIFICIO DON SEBASTIAN DE RAQUEN 126 DEPTOS.xlsx",
+    "clasificacion_original": "Departamentos\\Social con deuda",
+    "clasificacion_propuesta": "DS19",
+    "clasificacion_oficial": "DS19",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación por correo electrónico de Constructora e Inmobiliaria Independencia, recibida el 2026-10-21: Edificio Don Sebastián de Rauquén corresponde a DS19."
+  },
+  {
+    "proyecto_id": "PRY-003",
+    "nombre": "Batalla de Lircay II",
+    "archivo_presto": "data/raw/Proyecto 03/DS19/Recursos_TALCA - BATALLA DE LIRCAY II - 296 VIV CONTROL.xlsx",
+    "clasificacion_original": "DS19",
+    "clasificacion_propuesta": "DS19",
+    "clasificacion_oficial": "DS19",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS19. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario."
+  },
+  {
+    "proyecto_id": "PRY-004",
+    "nombre": "Parque Bicentenario V",
+    "archivo_presto": "data/raw/Proyecto 03/DS19/Recursos_TALCA - PARQUE BICENTENARIO V - 202 VIV.xlsx",
+    "clasificacion_original": "DS19",
+    "clasificacion_propuesta": "DS19",
+    "clasificacion_oficial": "DS19",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS19. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario."
+  },
+  {
+    "proyecto_id": "PRY-005",
+    "nombre": "Brisas de Pencahue",
+    "archivo_presto": "data/raw/Proyecto 03/DS49/Recursos_PENCAHUE - BRISAS DE PENCAHUE - 199 VIV DS49 - VALIDACIN SBANA.xlsx",
+    "clasificacion_original": "DS49",
+    "clasificacion_propuesta": "DS49",
+    "clasificacion_oficial": "DS49",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS49. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario."
+  },
+  {
+    "proyecto_id": "PRY-006",
+    "nombre": "Brisas de Loncomilla",
+    "archivo_presto": "data/raw/Proyecto 03/DS49/Recursos_SAN JAVIER - BRISAS DE LONCOMILLA - 525 VIV - DS49 V2.xlsx",
+    "clasificacion_original": "DS49",
+    "clasificacion_propuesta": "DS49",
+    "clasificacion_oficial": "DS49",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS49. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario."
+  },
+  {
+    "proyecto_id": "PRY-007",
+    "nombre": "Parque Bellavista III",
+    "archivo_presto": "data/raw/Proyecto 03/INMB/Recursos_CURICO - PARQUE BELLAVISTA III - 30 VIV.xlsx",
+    "clasificacion_original": "INMB",
+    "clasificacion_propuesta": "Inmobiliaria",
+    "clasificacion_oficial": "Inmobiliaria",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: INMB. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario."
+  },
+  {
+    "proyecto_id": "PRY-008",
+    "nombre": "Viñedos de Rauquén",
+    "archivo_presto": "data/raw/Proyecto 03/INMB/Recursos_CURICO - VIEDOS DE RAUQUEN - 55 VIV.xlsx",
+    "clasificacion_original": "INMB",
+    "clasificacion_propuesta": "Inmobiliaria",
+    "clasificacion_oficial": "Inmobiliaria",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: INMB. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario."
+  },
+  {
+    "proyecto_id": "PRY-009",
+    "nombre": "Parque San Valentín II",
+    "archivo_presto": "data/raw/Proyecto 03/INMB/Recursos_TALCA - CONDOMINIO PARQUE SAN VALENTIN II - 38 VIV.xlsx",
+    "clasificacion_original": "INMB",
+    "clasificacion_propuesta": "Inmobiliaria",
+    "clasificacion_oficial": "Inmobiliaria",
+    "estado_clasificacion": "confirmada",
+    "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: INMB. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario."
+  }
+]

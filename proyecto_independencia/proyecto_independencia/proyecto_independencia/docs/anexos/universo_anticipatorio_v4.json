@@ -1,0 +1,602 @@
+{
+  "estado": "Universo anticipatorio cerrado; sin ajuste ni selección",
+  "fecha": "2026-12-02",
+  "respuesta": "consumo_pct_requerimiento",
+  "instante_corte": "Lunes 00:00, antes de órdenes, recepciones, movimientos, avance y consumo de la semana objetivo",
+  "conteos_decision": {
+    "principal": 22,
+    "transformar": 1,
+    "reconstruir_previa": 6,
+    "sensibilidad_planificacion": 3,
+    "agrupacion": 4,
+    "excluida": 11
+  },
+  "terminos_principales_existentes": ["precio_unitario_referencia", "importe_referencia", "duracion_plan_dias", "peso_actividad", "n_predecesoras", "dias_desde_inicio_actividad", "tiempo_serie_dias", "mes_periodo", "clasificacion_oficial", "unidad_material", "tipologia_id", "cantidad_recibida_acumulada", "lead_time_promedio_previo", "proporcion_entregas_parciales_previas", "recepciones_previas", "dias_desde_ultima_recepcion", "saldo_stock_previo", "consumo_proxy_28d_previo", "entradas_bodega_28d_previas", "movimientos_28d", "tipo_movimiento_previo", "dias_desde_ultimo_movimiento"],
+  "termino_derivado": "movimientos_no_recepcion_previos",
+  "terminos_a_reconstruir": ["cantidad_ordenada_acumulada_previa", "valor_orden_acumulado_previo", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa", "proveedor_ultimo_previo"],
+  "sensibilidad_planificacion": ["avance_programado_pct", "presupuesto_pct_periodo", "cantidad_presupuestada_periodo"],
+  "identificadores_agrupacion": ["proyecto_id", "material_id", "actividad_id", "partida_id"],
+  "auditoria_escenarios": {
+    "base": {
+      "filas_ajuste": 89878,
+      "respuestas_conocidas": 89878,
+      "movimientos_no_recepcion": {
+        "minimo": 0,
+        "maximo": 102,
+        "valores_distintos": 103
+      },
+      "cobertura_principales": [
+        {
+          "variable": "precio_unitario_referencia",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 1736
+        },
+        {
+          "variable": "importe_referencia",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 10313
+        },
+        {
+          "variable": "duracion_plan_dias",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 28
+        },
+        {
+          "variable": "peso_actividad",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 138
+        },
+        {
+          "variable": "n_predecesoras",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 2
+        },
+        {
+          "variable": "dias_desde_inicio_actividad",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 61
+        },
+        {
+          "variable": "tiempo_serie_dias",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 84
+        },
+        {
+          "variable": "mes_periodo",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 12
+        },
+        {
+          "variable": "clasificacion_oficial",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 3
+        },
+        {
+          "variable": "unidad_material",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 23
+        },
+        {
+          "variable": "tipologia_id",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 116
+        },
+        {
+          "variable": "cantidad_recibida_acumulada",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 7401
+        },
+        {
+          "variable": "lead_time_promedio_previo",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 411
+        },
+        {
+          "variable": "proporcion_entregas_parciales_previas",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 67
+        },
+        {
+          "variable": "recepciones_previas",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 27
+        },
+        {
+          "variable": "dias_desde_ultima_recepcion",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 295
+        },
+        {
+          "variable": "saldo_stock_previo",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 52243
+        },
+        {
+          "variable": "consumo_proxy_28d_previo",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 45927
+        },
+        {
+          "variable": "entradas_bodega_28d_previas",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 7347
+        },
+        {
+          "variable": "movimientos_28d",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 13
+        },
+        {
+          "variable": "tipo_movimiento_previo",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 4
+        },
+        {
+          "variable": "dias_desde_ultimo_movimiento",
+          "n_ajuste": 89878,
+          "n_respuesta_conocida": 89878,
+          "n_pares": 89878,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 87
+        }
+      ]
+    },
+    "favorable": {
+      "filas_ajuste": 89580,
+      "respuestas_conocidas": 89580,
+      "movimientos_no_recepcion": {
+        "minimo": 0,
+        "maximo": 85,
+        "valores_distintos": 86
+      },
+      "cobertura_principales": [
+        {
+          "variable": "precio_unitario_referencia",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 1736
+        },
+        {
+          "variable": "importe_referencia",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 10292
+        },
+        {
+          "variable": "duracion_plan_dias",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 28
+        },
+        {
+          "variable": "peso_actividad",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 137
+        },
+        {
+          "variable": "n_predecesoras",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 2
+        },
+        {
+          "variable": "dias_desde_inicio_actividad",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 55
+        },
+        {
+          "variable": "tiempo_serie_dias",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 83
+        },
+        {
+          "variable": "mes_periodo",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 12
+        },
+        {
+          "variable": "clasificacion_oficial",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 3
+        },
+        {
+          "variable": "unidad_material",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 23
+        },
+        {
+          "variable": "tipologia_id",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 116
+        },
+        {
+          "variable": "cantidad_recibida_acumulada",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 7184
+        },
+        {
+          "variable": "lead_time_promedio_previo",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 228
+        },
+        {
+          "variable": "proporcion_entregas_parciales_previas",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 48
+        },
+        {
+          "variable": "recepciones_previas",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 23
+        },
+        {
+          "variable": "dias_desde_ultima_recepcion",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 285
+        },
+        {
+          "variable": "saldo_stock_previo",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 52504
+        },
+        {
+          "variable": "consumo_proxy_28d_previo",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 41726
+        },
+        {
+          "variable": "entradas_bodega_28d_previas",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 6734
+        },
+        {
+          "variable": "movimientos_28d",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 11
+        },
+        {
+          "variable": "tipo_movimiento_previo",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 4
+        },
+        {
+          "variable": "dias_desde_ultimo_movimiento",
+          "n_ajuste": 89580,
+          "n_respuesta_conocida": 89580,
+          "n_pares": 89580,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 85
+        }
+      ]
+    },
+    "adverso": {
+      "filas_ajuste": 94806,
+      "respuestas_conocidas": 94806,
+      "movimientos_no_recepcion": {
+        "minimo": 0,
+        "maximo": 136,
+        "valores_distintos": 135
+      },
+      "cobertura_principales": [
+        {
+          "variable": "precio_unitario_referencia",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 1749
+        },
+        {
+          "variable": "importe_referencia",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 10633
+        },
+        {
+          "variable": "duracion_plan_dias",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 28
+        },
+        {
+          "variable": "peso_actividad",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 142
+        },
+        {
+          "variable": "n_predecesoras",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 2
+        },
+        {
+          "variable": "dias_desde_inicio_actividad",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 82
+        },
+        {
+          "variable": "tiempo_serie_dias",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 90
+        },
+        {
+          "variable": "mes_periodo",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 12
+        },
+        {
+          "variable": "clasificacion_oficial",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 3
+        },
+        {
+          "variable": "unidad_material",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 23
+        },
+        {
+          "variable": "tipologia_id",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 116
+        },
+        {
+          "variable": "cantidad_recibida_acumulada",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 7509
+        },
+        {
+          "variable": "lead_time_promedio_previo",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 794
+        },
+        {
+          "variable": "proporcion_entregas_parciales_previas",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 80
+        },
+        {
+          "variable": "recepciones_previas",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 30
+        },
+        {
+          "variable": "dias_desde_ultima_recepcion",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 299
+        },
+        {
+          "variable": "saldo_stock_previo",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 53722
+        },
+        {
+          "variable": "consumo_proxy_28d_previo",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 52346
+        },
+        {
+          "variable": "entradas_bodega_28d_previas",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 7630
+        },
+        {
+          "variable": "movimientos_28d",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 16
+        },
+        {
+          "variable": "tipo_movimiento_previo",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 4
+        },
+        {
+          "variable": "dias_desde_ultimo_movimiento",
+          "n_ajuste": 94806,
+          "n_respuesta_conocida": 94806,
+          "n_pares": 94806,
+          "faltante_predictor_pct": 0,
+          "valores_distintos": 96
+        }
+      ]
+    }
+  },
+  "ordenes_en_lunes_de_corte": {
+    "base": {
+      "ordenes_totales": 14622,
+      "ordenes_en_fecha_de_corte": 2220,
+      "fechas_de_corte_afectadas": 89
+    },
+    "favorable": {
+      "ordenes_totales": 14622,
+      "ordenes_en_fecha_de_corte": 1791,
+      "fechas_de_corte_afectadas": 59
+    },
+    "adverso": {
+      "ordenes_totales": 14622,
+      "ordenes_en_fecha_de_corte": 2150,
+      "fechas_de_corte_afectadas": 102
+    }
+  },
+  "prueba_final_consultada": false,
+  "dashboard_modificado": false,
+  "bases_modificadas": false
+}

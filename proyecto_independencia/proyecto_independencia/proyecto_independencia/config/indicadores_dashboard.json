@@ -1,0 +1,215 @@
+{
+  "version": 5,
+  "estado_datos": "simulados",
+  "advertencia_global": "Datos operacionales simulados. No representan desempeño observado de Constructora e Inmobiliaria Independencia.",
+  "filtros_globales": [
+    {
+      "id": "escenario_id",
+      "etiqueta": "Escenario",
+      "orden": [
+        "favorable",
+        "base",
+        "adverso"
+      ],
+      "valor_inicial": "base"
+    },
+    {
+      "id": "clasificacion_oficial",
+      "etiqueta": "Tipo de proyecto",
+      "orden": [
+        "Todas",
+        "DS19",
+        "DS49",
+        "DS01",
+        "Inmobiliaria"
+      ],
+      "valor_inicial": "Todas"
+    },
+    {
+      "id": "proyecto_id",
+      "etiqueta": "Proyecto",
+      "valor_inicial": "Todos los proyectos",
+      "depende_de": "clasificacion_oficial",
+      "regla": "Mostrar solo proyectos de la clasificación seleccionada y restablecer la selección al cambiarla.",
+      "estado_sin_datos": "No hay proyectos de esta clasificación en la entrega actual."
+    },
+    {
+      "id": "periodo",
+      "etiqueta": "Periodo",
+      "valor_inicial": "Todo el periodo disponible",
+      "tipo": "rango_fechas"
+    }
+  ],
+  "indicadores": [
+    {
+      "id": "proyectos",
+      "etiqueta": "Proyectos",
+      "fuente": "resumen_proyecto_escenario.csv",
+      "formula": "n_distinct(proyecto_id)",
+      "formato": "entero"
+    },
+    {
+      "id": "valor_presupuesto_referencia",
+      "etiqueta": "Valor presupuestario de materiales analizados",
+      "fuente": "resumen_proyecto_escenario.csv",
+      "formula": "sum(valor_presupuesto_referencia)",
+      "formato": "CLP abreviado"
+    },
+    {
+      "id": "ratio_valor_compra_presupuesto",
+      "etiqueta": "Compra / presupuesto",
+      "fuente": "resumen_proyecto_escenario.csv",
+      "formula": "sum(valor_compras) / sum(valor_presupuesto_referencia)",
+      "formato": "porcentaje"
+    },
+    {
+      "id": "ratio_valor_proxy_presupuesto",
+      "etiqueta": "Consumo estimado / presupuesto",
+      "fuente": "resumen_proyecto_escenario.csv",
+      "formula": "sum(valor_consumo_proxy_referencia) / sum(valor_presupuesto_referencia)",
+      "formato": "porcentaje"
+    },
+    {
+      "id": "lead_time_medio_dias",
+      "etiqueta": "Lead time medio",
+      "fuente": "resumen_proyecto_escenario.csv",
+      "formula": "media ponderada por recepciones",
+      "formato": "días, un decimal"
+    },
+    {
+      "id": "retraso_medio_actividad_dias",
+      "etiqueta": "Retraso medio",
+      "fuente": "resumen_actividad_escenario.csv",
+      "formula": "mean(retraso_simulado_dias)",
+      "formato": "días, un decimal"
+    },
+    {
+      "id": "salidas_vinculadas_actividad_pct",
+      "etiqueta": "Salidas trazables",
+      "fuente": "resumen_proyecto_escenario.csv",
+      "formula": "porcentaje de salidas con actividad_id",
+      "formato": "porcentaje"
+    },
+    {
+      "id": "entregas_parciales_pct",
+      "etiqueta": "Entregas parciales",
+      "fuente": "resumen_proyecto_escenario.csv",
+      "formula": "porcentaje de recepciones parciales",
+      "formato": "porcentaje"
+    }
+  ],
+  "colores": {
+    "escenario": {
+      "favorable": "#78BE20",
+      "base": "#007866",
+      "adverso": "#DC9637"
+    },
+    "clasificacion": {
+      "DS19": "#00453B",
+      "DS49": "#007866",
+      "DS01": "#78BE20",
+      "Inmobiliaria": "#DC9637",
+      "sin_datos": "#858585"
+    }
+  },
+  "reglas_interfaz": [
+    "Mantener visibles los filtros globales en todas las pestañas analíticas.",
+    "No usar el color como única señal.",
+    "Cada gráfico debe mostrar pregunta, unidad y ayuda de interpretación.",
+    "Recalcular razones desde numerador y denominador; no promediar porcentajes.",
+    "No sumar cantidades con unidades diferentes.",
+    "Permitir descargar la tabla filtrada de cada visualización.",
+    "Explicar en cada pestaña temática la lógica, propósito, bibliografía y limitación de las bases utilizadas.",
+    "Identificar por separado datos empresariales, simulados y derivados.",
+    "Incluir relaciones bivariadas alineadas con las preguntas del Data Brief y describir sus patrones sin atribuir explicaciones no sustentadas.",
+    "Reservar el análisis multivariado para datos reales con calidad y estructura suficientes.",
+    "Cada gráfico debe incluir una explicación de lectura y una interpretación recalculada con los filtros actuales.",
+    "Ofrecer un diccionario interactivo por base y variable con origen, simulación, uso, respaldo y limitación."
+  ],
+  "explicacion_bases": {
+    "proyectos_y_avance": [
+      "programacion_obra",
+      "avance_obra",
+      "consumo_analitico"
+    ],
+    "compras_y_bodega": [
+      "ordenes_compra",
+      "recepciones",
+      "movimientos_bodega"
+    ],
+    "materiales_y_tipologias": [
+      "maestro_presupuesto",
+      "consumo_analitico"
+    ],
+    "campos_obligatorios": [
+      "una_fila_representa",
+      "funcion_analisis",
+      "como_se_obtuvo",
+      "origen_respaldo",
+      "archivo",
+      "limitacion"
+    ]
+  },
+  "analisis_bivariados": [
+    {
+      "pestana": "Proyectos y avance",
+      "x": "avance_observado_pct",
+      "y": "ratio_valor_proxy_presupuesto",
+      "nivel": "actividad",
+      "lectura": "descriptiva"
+    },
+    {
+      "pestana": "Compras y bodega",
+      "x": "valor_orden",
+      "y": "lead_time_dias",
+      "nivel": "recepcion",
+      "lectura": "descriptiva"
+    },
+    {
+      "pestana": "Materiales y tipologías",
+      "x": "ratio_valor_compra_presupuesto",
+      "y": "ratio_valor_proxy_presupuesto",
+      "nivel": "material_proyecto",
+      "lectura": "descriptiva"
+    }
+  ],
+  "interpretaciones_graficos": {
+    "obligatorias": true,
+    "componentes": [
+      "como_leer",
+      "interpretacion_filtro_actual",
+      "cautela_metodologica"
+    ],
+    "reactivas_a": [
+      "escenario_id",
+      "clasificacion_oficial",
+      "proyecto_id"
+    ],
+    "graficos_avanzados": [
+      "avance_consumo",
+      "valor_orden_lead_time",
+      "compra_consumo_relativo"
+    ],
+    "regla": "La interpretación se recalcula desde los datos filtrados y describe únicamente los patrones observados en la selección."
+  },
+  "catalogo_bases_variables": {
+    "pestana": "Calidad y metodología",
+    "bases": 7,
+    "filtros_en_cascada": [
+      "base_id",
+      "variable_id"
+    ],
+    "fuentes": [
+      "config/simulacion/bases_dashboard.csv",
+      "config/simulacion/variables_dashboard.csv"
+    ],
+    "campos_detalle_variable": [
+      "definicion",
+      "categoria_origen",
+      "regla_generacion",
+      "uso_eda",
+      "respaldo",
+      "estado_parametro"
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+tabulate>=0.9
+playwright>=1.45
+openpyxl>=3.1

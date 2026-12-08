@@ -1,0 +1,4 @@
+﻿escenario,actividades_con_avance_pct,flujos_presupuesto_con_orden_pct,ordenes_con_recepcion_pct,recepciones_con_entrada_pct,salidas_vinculadas_actividad_pct,cobertura_consumo_media_pct
+favorable,100.0,100.0,100.0,100.0,95.015,100.0
+base,100.0,100.0,100.0,100.0,84.999,100.0
+adverso,100.0,100.0,100.0,100.0,70.14,100.0

@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "alcance": "Especificación previa a la simulación y al EDA. No contiene observaciones simuladas ni resultados de modelos.",
+  "bases": [
+    {
+      "base_id": "maestro_presupuesto",
+      "nombre": "Maestro y presupuesto",
+      "estado": "real_recibida",
+      "fuente": "Presto, tipologías y Maestro integrado",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "clave_primaria": ["proyecto_id", "tipologia_id", "partida_id", "material_id"],
+      "proposito": "Aportar códigos, unidades, partidas, tipologías, cantidades e importes de referencia.",
+      "limitacion": "La presencia presupuestaria no demuestra compra, recepción, salida de bodega ni consumo efectivo."
+    },
+    {
+      "base_id": "programacion_obra",
+      "nombre": "Programación de obra tipo carta Gantt",
+      "estado": "prometida_no_recibida_simular",
+      "fuente": "Información de reunión con la constructora y necesidad del Data Brief",
+      "granularidad": "una actividad programada por proyecto, partida y, cuando corresponda, tipología",
+      "clave_primaria": ["actividad_id"],
+      "claves_foraneas": ["proyecto_id", "partida_id", "tipologia_id"],
+      "proposito": "Representar fechas previstas, duración, precedencias y peso de actividades.",
+      "limitacion": "Una Gantt programada no equivale a avance ejecutado; tipología y partida pueden no existir al mismo nivel en la fuente real."
+    },
+    {
+      "base_id": "avance_obra",
+      "nombre": "Seguimiento del avance físico",
+      "estado": "prometida_no_recibida_simular",
+      "fuente": "Curvas, informes de avance o estados de pago declarados en el Data Brief",
+      "granularidad": "una medición de una actividad en una fecha de corte",
+      "clave_primaria": ["actividad_id", "fecha_corte"],
+      "claves_foraneas": ["actividad_id", "proyecto_id"],
+      "proposito": "Comparar avance programado y observado y vincularlo temporalmente con materiales.",
+      "limitacion": "El nivel real de detalle es desconocido; si solo existe avance global de obra, no permite atribuir consumo a una partida."
+    },
+    {
+      "base_id": "ordenes_compra",
+      "nombre": "Líneas de órdenes de compra",
+      "estado": "prometida_no_recibida_simular",
+      "fuente": "Órdenes de compra declaradas por la constructora en el Data Brief",
+      "granularidad": "un material en una línea de una orden de compra",
+      "clave_primaria": ["orden_id", "linea_id"],
+      "claves_foraneas": ["proyecto_id", "material_id", "proveedor_id"],
+      "proposito": "Representar cantidad, precio, proveedor, fechas y estado de la compra.",
+      "limitacion": "Ordenar no equivale a recibir ni consumir; una línea puede tener varias recepciones."
+    },
+    {
+      "base_id": "recepciones",
+      "nombre": "Recepciones de compras",
+      "estado": "derivada_de_base_prometida_simular",
+      "fuente": "Desagregación necesaria para representar entregas parciales y calcular lead time",
+      "granularidad": "un evento de recepción de una línea de orden",
+      "clave_primaria": ["recepcion_id"],
+      "claves_foraneas": ["orden_id", "linea_id", "proyecto_id", "material_id"],
+      "proposito": "Separar fecha y cantidad ordenada de fecha y cantidad efectivamente recibida.",
+      "limitacion": "La constructora puede registrar recepción dentro de compras o bodega; la estructura final deberá adaptarse a la fuente real."
+    },
+    {
+      "base_id": "movimientos_bodega",
+      "nombre": "Movimientos de bodega",
+      "estado": "prometida_no_recibida_simular",
+      "fuente": "Entradas y salidas de bodega declaradas en el Data Brief",
+      "granularidad": "un movimiento de un material, en una bodega y fecha",
+      "clave_primaria": ["movimiento_id"],
+      "claves_foraneas": ["proyecto_id", "material_id", "bodega_id", "actividad_id", "recepcion_id"],
+      "proposito": "Reconstruir entradas, salidas, devoluciones, transferencias, ajustes y saldo.",
+      "limitacion": "Una salida de bodega solo será consumo observado proxy cuando exista vínculo y criterio de uso; no se asumirá automáticamente."
+    },
+    {
+      "base_id": "consumo_analitico",
+      "nombre": "Consumo analítico por período",
+      "estado": "derivada_simulada",
+      "fuente": "Agregación documentada de movimientos de bodega vinculables con actividad",
+      "granularidad": "material, proyecto, partida, tipología y período de análisis",
+      "clave_primaria": ["proyecto_id", "material_id", "partida_id", "tipologia_id", "periodo"],
+      "claves_foraneas": ["proyecto_id", "material_id", "partida_id", "tipologia_id"],
+      "proposito": "Producir una medida comparable con avance y cantidades presupuestadas/compradas.",
+      "limitacion": "Es una construcción analítica; debe conservar su cobertura y no presentarse como consumo físico observado real."
+    }
+  ]
+}

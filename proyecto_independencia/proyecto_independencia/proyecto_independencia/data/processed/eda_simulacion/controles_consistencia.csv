@@ -1,0 +1,8 @@
+﻿control,resultado,esperado,estado,detalle
+avance_fuera_0_100,0.0,0,OK,Porcentajes planificados u observados fuera del dominio.
+avance_no_monotono,0.0,0,OK,Descensos dentro de una actividad.
+fecha_comprometida_antes_orden,0.0,0,OK,Secuencia temporal de compra.
+recepcion_antes_orden,0.0,0,OK,Secuencia orden-recepción.
+stock_negativo,0.0,0,OK,Saldo reconstruido.
+cantidades_no_positivas_orden,0.0,0,OK,Cantidad ordenada.
+cantidades_no_positivas_recepcion,0.0,0,OK,Cantidad recibida.

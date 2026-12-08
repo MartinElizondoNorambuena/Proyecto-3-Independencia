@@ -1,0 +1,5692 @@
+{
+  "version": 2,
+  "regla_n_viv": "Número de viviendas según criterio interno de Constructora Independencia: un pareo completo cuenta como una unidad y cada departamento como una vivienda.",
+  "proyectos": [
+    {
+      "proyecto_id": "PRY-001",
+      "nombre": "Hacienda La Esmeralda - Edificio Hacienda IV",
+      "archivo_presto": "data/raw/Proyecto 03/Departamentos/Inmobilaria/Recursos_TALCA - HACIENDA LA ESMERALDA - EDIFICIO HACIENDA IV 87 DEPTOS.xlsx",
+      "clasificacion_original": "Departamentos\\Inmobilaria",
+      "clasificacion_propuesta": "Inmobiliaria",
+      "clasificacion_oficial": "Inmobiliaria",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación por correo electrónico de Constructora e Inmobiliaria Independencia, recibida el 2026-10-21: Hacienda La Esmeralda - Edificio Hacienda IV corresponde a Inmobiliario. Se normaliza como Inmobiliaria según el dominio oficial del Maestro.",
+      "filas_recursos": 58,
+      "agrupaciones": 5,
+      "tipologias_residenciales": 0,
+      "tipologias_con_contraste_historico": 0,
+      "n_viv_interno_observado": null,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar tipologías y conteo residencial; factor de edificio no equivale a departamentos"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-002",
+      "nombre": "Edificio Don Sebastián de Rauquén",
+      "archivo_presto": "data/raw/Proyecto 03/Departamentos/Social con deuda/Recursos_CURICO - EDIFICIO DON SEBASTIAN DE RAQUEN 126 DEPTOS.xlsx",
+      "clasificacion_original": "Departamentos\\Social con deuda",
+      "clasificacion_propuesta": "DS19",
+      "clasificacion_oficial": "DS19",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación por correo electrónico de Constructora e Inmobiliaria Independencia, recibida el 2026-10-21: Edificio Don Sebastián de Rauquén corresponde a DS19.",
+      "filas_recursos": 2941,
+      "agrupaciones": 24,
+      "tipologias_residenciales": 0,
+      "tipologias_con_contraste_historico": 0,
+      "n_viv_interno_observado": null,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar tipologías y conteo residencial; factor de edificio no equivale a departamentos"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-003",
+      "nombre": "Batalla de Lircay II",
+      "archivo_presto": "data/raw/Proyecto 03/DS19/Recursos_TALCA - BATALLA DE LIRCAY II - 296 VIV CONTROL.xlsx",
+      "clasificacion_original": "DS19",
+      "clasificacion_propuesta": "DS19",
+      "clasificacion_oficial": "DS19",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS19. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario.",
+      "filas_recursos": 6567,
+      "agrupaciones": 16,
+      "tipologias_residenciales": 5,
+      "tipologias_con_contraste_historico": 5,
+      "n_viv_interno_observado": 149,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar cobertura completa del proyecto"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-004",
+      "nombre": "Parque Bicentenario V",
+      "archivo_presto": "data/raw/Proyecto 03/DS19/Recursos_TALCA - PARQUE BICENTENARIO V - 202 VIV.xlsx",
+      "clasificacion_original": "DS19",
+      "clasificacion_propuesta": "DS19",
+      "clasificacion_oficial": "DS19",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS19. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario.",
+      "filas_recursos": 6488,
+      "agrupaciones": 15,
+      "tipologias_residenciales": 5,
+      "tipologias_con_contraste_historico": 5,
+      "n_viv_interno_observado": 102,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar cobertura completa del proyecto"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-005",
+      "nombre": "Brisas de Pencahue",
+      "archivo_presto": "data/raw/Proyecto 03/DS49/Recursos_PENCAHUE - BRISAS DE PENCAHUE - 199 VIV DS49 - VALIDACIN SBANA.xlsx",
+      "clasificacion_original": "DS49",
+      "clasificacion_propuesta": "DS49",
+      "clasificacion_oficial": "DS49",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS49. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario.",
+      "filas_recursos": 7310,
+      "agrupaciones": 21,
+      "tipologias_residenciales": 6,
+      "tipologias_con_contraste_historico": 4,
+      "n_viv_interno_observado": 103,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar cobertura completa del proyecto",
+        "Completar contraste de tipologías sin enlace Batalla"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-006",
+      "nombre": "Brisas de Loncomilla",
+      "archivo_presto": "data/raw/Proyecto 03/DS49/Recursos_SAN JAVIER - BRISAS DE LONCOMILLA - 525 VIV - DS49 V2.xlsx",
+      "clasificacion_original": "DS49",
+      "clasificacion_propuesta": "DS49",
+      "clasificacion_oficial": "DS49",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: DS49. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario.",
+      "filas_recursos": 7877,
+      "agrupaciones": 25,
+      "tipologias_residenciales": 7,
+      "tipologias_con_contraste_historico": 6,
+      "n_viv_interno_observado": 279,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar cobertura completa del proyecto",
+        "Completar contraste de tipologías sin enlace Batalla"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-007",
+      "nombre": "Parque Bellavista III",
+      "archivo_presto": "data/raw/Proyecto 03/INMB/Recursos_CURICO - PARQUE BELLAVISTA III - 30 VIV.xlsx",
+      "clasificacion_original": "INMB",
+      "clasificacion_propuesta": "Inmobiliaria",
+      "clasificacion_oficial": "Inmobiliaria",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: INMB. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario.",
+      "filas_recursos": 2695,
+      "agrupaciones": 9,
+      "tipologias_residenciales": 2,
+      "tipologias_con_contraste_historico": 2,
+      "n_viv_interno_observado": 15,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar cobertura completa del proyecto"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-008",
+      "nombre": "Viñedos de Rauquén",
+      "archivo_presto": "data/raw/Proyecto 03/INMB/Recursos_CURICO - VIEDOS DE RAUQUEN - 55 VIV.xlsx",
+      "clasificacion_original": "INMB",
+      "clasificacion_propuesta": "Inmobiliaria",
+      "clasificacion_oficial": "Inmobiliaria",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: INMB. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario.",
+      "filas_recursos": 6913,
+      "agrupaciones": 37,
+      "tipologias_residenciales": 6,
+      "tipologias_con_contraste_historico": 2,
+      "n_viv_interno_observado": 31,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar cobertura completa del proyecto",
+        "Completar contraste de tipologías sin enlace Batalla"
+      ]
+    },
+    {
+      "proyecto_id": "PRY-009",
+      "nombre": "Parque San Valentín II",
+      "archivo_presto": "data/raw/Proyecto 03/INMB/Recursos_TALCA - CONDOMINIO PARQUE SAN VALENTIN II - 38 VIV.xlsx",
+      "clasificacion_original": "INMB",
+      "clasificacion_propuesta": "Inmobiliaria",
+      "clasificacion_oficial": "Inmobiliaria",
+      "estado_clasificacion": "confirmada",
+      "fuente_confirmacion": "Confirmación del usuario en esta conversación: respetar las categorías de los siete proyectos según la información entregada por Constructora Independencia. Antecedente local: INMB. No corresponde a certificación regulatoria externa ni a una etiqueta explícita verificada en todas las hojas. Hacienda IV y Don Sebastián se excluyen de esta confirmación por instrucción del usuario.",
+      "filas_recursos": 2309,
+      "agrupaciones": 7,
+      "tipologias_residenciales": 2,
+      "tipologias_con_contraste_historico": 2,
+      "n_viv_interno_observado": 38,
+      "alcance_conteo": "Capitulo VIVIENDAS; una vez por tipología; no certifica cobertura contractual",
+      "pendientes": [
+        "Confirmar cobertura completa del proyecto"
+      ]
+    }
+  ],
+  "agrupaciones": [
+    {
+      "agrupacion_id": "G-8d1987693dc46874",
+      "proyecto_id": "PRY-001",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "AISLACION TERMICA Y ACUSTICA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 14,
+      "fuente_id": "F-85fac956a67be865",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          7,
+          20
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-89aa92a544f5e78b",
+      "proyecto_id": "PRY-001",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "CARPINTERIA METALICA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 10,
+      "fuente_id": "F-85fac956a67be865",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          34,
+          43
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-a2da0538931c54e5",
+      "proyecto_id": "PRY-001",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "CIELOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 13,
+      "fuente_id": "F-85fac956a67be865",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          21,
+          33
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-361cf68e137e6d89",
+      "proyecto_id": "PRY-001",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "CUBIERTA Y HOJALATERIA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 5,
+      "fuente_id": "F-85fac956a67be865",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          6
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-8fe95b87c11860d8",
+      "proyecto_id": "PRY-001",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "OBRAS ADICIONALES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 16,
+      "fuente_id": "F-85fac956a67be865",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          44,
+          59
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-380787b4506bbbc2",
+      "proyecto_id": "PRY-002",
+      "capitulo": "ADICIONAL LOTEO",
+      "subcapitulo": "ADICIONALES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 6,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2315,
+          2320
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-145bbf5d2d377db6",
+      "proyecto_id": "PRY-002",
+      "capitulo": "ADICIONAL LOTEO",
+      "subcapitulo": "FUNDACION GRUA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 9,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2321,
+          2329
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-b72c9a20d00bf072",
+      "proyecto_id": "PRY-002",
+      "capitulo": "ADICIONAL LOTEO",
+      "subcapitulo": "MUROS DE CONTENCION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 11,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2503,
+          2513
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-1abe7df5f397db3b",
+      "proyecto_id": "PRY-002",
+      "capitulo": "ADICIONAL LOTEO",
+      "subcapitulo": "MUROS Y VIGAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 26,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2477,
+          2502
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-5612fb94d4022646",
+      "proyecto_id": "PRY-002",
+      "capitulo": "ADICIONAL LOTEO",
+      "subcapitulo": "VEREDAS LOCALIZACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 147,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2330,
+          2476
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-5dd71c667b893b0f",
+      "proyecto_id": "PRY-002",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "INSTALACIONES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 52,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          738,
+          789
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-e4257d7a684af539",
+      "proyecto_id": "PRY-002",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "OBRA GRUESA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 203,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          204
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-7f34c87314e73d87",
+      "proyecto_id": "PRY-002",
+      "capitulo": "EDIFICIO",
+      "subcapitulo": "TERMINACIONES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 533,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          205,
+          737
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-12b00579e442f0fb",
+      "proyecto_id": "PRY-002",
+      "capitulo": "EQUIPAMIENTO",
+      "subcapitulo": "CASETA DE GUARDIA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 1,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2314,
+          2314
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-354f0ab2f0e81dbc",
+      "proyecto_id": "PRY-002",
+      "capitulo": "EQUIPAMIENTO",
+      "subcapitulo": "PUNTO LIMPIO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 24,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2290,
+          2313
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-d7e832298adefbca",
+      "proyecto_id": "PRY-002",
+      "capitulo": "EQUIPAMIENTO",
+      "subcapitulo": "SALA MULTIUSO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 455,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1835,
+          2289
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-014ce6944d680849",
+      "proyecto_id": "PRY-002",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "INSTALACION DE FAENAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 107,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2836,
+          2942
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-00a776c41db0c564",
+      "proyecto_id": "PRY-002",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "RESUPRE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 322,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2514,
+          2835
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-5da7c0361d38e85d",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CALLE 14",
+      "subcapitulo": "AGUAS LLUVIAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 115,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1720,
+          1834
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-9b9a0941344250c8",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CALLE 14",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 96,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1624,
+          1719
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-80aef83b0c3956fe",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "AGUAS LLUVIAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 38,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          790,
+          827
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-0471f379c9be37e7",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "AREAS VERDES Y EQUIPAMIENTO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 89,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1505,
+          1593
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-8835f5f5d4ce9efe",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "CIERROS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 30,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1594,
+          1623
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-d6eaadb7bb09eeab",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "CORRIENTES DEBILES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 5,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          957,
+          961
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-116cebb4bce307de",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "ELECTRICO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 12,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          945,
+          956
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-47fa6bea0555d4bb",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "IMIV",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 213,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1292,
+          1504
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-72063ab3db0356aa",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "PAVIMENTACION ACCESO SERVIU",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 183,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1109,
+          1291
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-e59d2f952b870ce7",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "PAVIMENTACION INTERIOR",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 147,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          962,
+          1108
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-09e71c556825fe83",
+      "proyecto_id": "PRY-002",
+      "capitulo": "URBANIZACION - CONDOMINIO",
+      "subcapitulo": "SANITARIO EXTERIOR",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 117,
+      "fuente_id": "F-5c768480064fae4e",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          828,
+          944
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-20be7cb9e6730f2f",
+      "proyecto_id": "PRY-003",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "INSTALACION DE FAENAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 107,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6462,
+          6568
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-1ef21094c05546eb",
+      "proyecto_id": "PRY-003",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "RESUPRE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 325,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6137,
+          6461
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-a4d5f209848429b9",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ADICIONALES LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 300,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5457,
+          5756
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-50dcbd49b1390175",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 182,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4507,
+          4688
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-4fe9dafe80df75a4",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUAS LLUVIAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 146,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4933,
+          5078
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-6620aab47bfe6897",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4689,
+          4810
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-3664b0e36692e4b7",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO REFUERZO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4811,
+          4932
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-063326a380884709",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AREAS VERDES Y EQUIPAMIENTOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 173,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5284,
+          5456
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-3218e26d8a666695",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "IMIV",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 54,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5230,
+          5283
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-cc2792e061e789bb",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "LOCAL COMERCIAL",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 380,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5757,
+          6136
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-46160bba7f75c9d8",
+      "proyecto_id": "PRY-003",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 151,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5079,
+          5229
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-6243daa7e1c7f763",
+      "proyecto_id": "PRY-003",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA PEUMO DS19",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": 2,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 758,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          3749,
+          4506
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 6,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Batalla de Lircay II",
+          "fuente_batalla_id": "F-854ab5e9d26df4fd",
+          "hoja_batalla": "PEUMO DS19",
+          "factores_filas_csv": [
+            6
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0011
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-ddddad782e4d4024",
+      "proyecto_id": "PRY-003",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO DUBLIN",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 29,
+      "factores_distintos_fuente": [
+        "29"
+      ],
+      "n_viv_interno": 29,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 945,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1909,
+          2853
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 4,
+          "factor_catalogo": 29.0,
+          "nombre_proyecto_catalogo": "Batalla de Lircay II",
+          "fuente_batalla_id": "F-854ab5e9d26df4fd",
+          "hoja_batalla": "DUBLIN",
+          "factores_filas_csv": [
+            4
+          ],
+          "ratio_mediano": [
+            29.0
+          ],
+          "cv": [
+            0.0001
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-1e018f3dbcc4fd5e",
+      "proyecto_id": "PRY-003",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MALAGA II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 38,
+      "factores_distintos_fuente": [
+        "38"
+      ],
+      "n_viv_interno": 38,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 934,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          975,
+          1908
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 3,
+          "factor_catalogo": 38.0,
+          "nombre_proyecto_catalogo": "Batalla de Lircay II",
+          "fuente_batalla_id": "F-854ab5e9d26df4fd",
+          "hoja_batalla": "MALAGA II",
+          "factores_filas_csv": [
+            3
+          ],
+          "ratio_mediano": [
+            38.0
+          ],
+          "cv": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-7872ed7db00e1cfc",
+      "proyecto_id": "PRY-003",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO PRAGA II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 43,
+      "factores_distintos_fuente": [
+        "43"
+      ],
+      "n_viv_interno": 43,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 973,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          974
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 2,
+          "factor_catalogo": 43.0,
+          "nombre_proyecto_catalogo": "Batalla de Lircay II",
+          "fuente_batalla_id": "F-854ab5e9d26df4fd",
+          "hoja_batalla": "PRAGA II",
+          "factores_filas_csv": [
+            2
+          ],
+          "ratio_mediano": [
+            43.0
+          ],
+          "cv": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-cca1617600352bbb",
+      "proyecto_id": "PRY-003",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO TOLEDO II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 37,
+      "factores_distintos_fuente": [
+        "37"
+      ],
+      "n_viv_interno": 37,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 895,
+      "fuente_id": "F-1b2337eddd09027c",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2854,
+          3748
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 5,
+          "factor_catalogo": 37.0,
+          "nombre_proyecto_catalogo": "Batalla de Lircay II",
+          "fuente_batalla_id": "F-854ab5e9d26df4fd",
+          "hoja_batalla": "TOLEDO II",
+          "factores_filas_csv": [
+            5
+          ],
+          "ratio_mediano": [
+            37.0
+          ],
+          "cv": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-249379784be2461c",
+      "proyecto_id": "PRY-004",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "INSTALACION DE FAENAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 107,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6383,
+          6489
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-beb14435917d013c",
+      "proyecto_id": "PRY-004",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "RESUPRE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 325,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6058,
+          6382
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-775b764d900bf889",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ADICIONALES LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 301,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5377,
+          5677
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f75cae98b0635523",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 190,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4524,
+          4713
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f304ec0c7d9b342a",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUAS LLUVIAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 141,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4836,
+          4976
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-3073feb1aa179cee",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4714,
+          4835
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-b614c98d8d8c423c",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AREAS VERDES Y EQUIPAMIENTOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 202,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5175,
+          5376
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f981b20a7273c0a7",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "IMIV",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 55,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5120,
+          5174
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-a29d67882719b3d0",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "LOCAL COMERCIAL",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 380,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5678,
+          6057
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-ec2615e96f83f6d8",
+      "proyecto_id": "PRY-004",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 143,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4977,
+          5119
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-b9194330dd382684",
+      "proyecto_id": "PRY-004",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA PEUMO DS19",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": 2,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 763,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          3761,
+          4523
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 11,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Parque Bicentenario V",
+          "fuente_batalla_id": "F-13953d0e6b4f6fc0",
+          "hoja_batalla": "PEUMO DS19",
+          "factores_filas_csv": [
+            11
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0011
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-a8174123fbe57221",
+      "proyecto_id": "PRY-004",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO DUBLIN",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 20,
+      "factores_distintos_fuente": [
+        "20"
+      ],
+      "n_viv_interno": 20,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 954,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1912,
+          2865
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 9,
+          "factor_catalogo": 20.0,
+          "nombre_proyecto_catalogo": "Parque Bicentenario V",
+          "fuente_batalla_id": "F-13953d0e6b4f6fc0",
+          "hoja_batalla": "DUBLIN",
+          "factores_filas_csv": [
+            9
+          ],
+          "ratio_mediano": [
+            20.0
+          ],
+          "cv": [
+            0.0001
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-64f91685a0d283af",
+      "proyecto_id": "PRY-004",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MALAGA II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 25,
+      "factores_distintos_fuente": [
+        "25"
+      ],
+      "n_viv_interno": 25,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 946,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          966,
+          1911
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 8,
+          "factor_catalogo": 25.0,
+          "nombre_proyecto_catalogo": "Parque Bicentenario V",
+          "fuente_batalla_id": "F-13953d0e6b4f6fc0",
+          "hoja_batalla": "MALAGA II",
+          "factores_filas_csv": [
+            8
+          ],
+          "ratio_mediano": [
+            25.0
+          ],
+          "cv": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-7224c097caf62f87",
+      "proyecto_id": "PRY-004",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO PRAGA II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 30,
+      "factores_distintos_fuente": [
+        "30"
+      ],
+      "n_viv_interno": 30,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 964,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          965
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 7,
+          "factor_catalogo": 30.0,
+          "nombre_proyecto_catalogo": "Parque Bicentenario V",
+          "fuente_batalla_id": "F-13953d0e6b4f6fc0",
+          "hoja_batalla": "PRAGA II",
+          "factores_filas_csv": [
+            7
+          ],
+          "ratio_mediano": [
+            30.0
+          ],
+          "cv": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-ee14c376b2b7a7ca",
+      "proyecto_id": "PRY-004",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO TOLEDO II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 25,
+      "factores_distintos_fuente": [
+        "25"
+      ],
+      "n_viv_interno": 25,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 895,
+      "fuente_id": "F-a8d7dd851543caeb",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2866,
+          3760
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 10,
+          "factor_catalogo": 25.0,
+          "nombre_proyecto_catalogo": "Parque Bicentenario V",
+          "fuente_batalla_id": "F-13953d0e6b4f6fc0",
+          "hoja_batalla": "TOLEDO II",
+          "factores_filas_csv": [
+            10
+          ],
+          "ratio_mediano": [
+            25.0
+          ],
+          "cv": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-c19141725b65159e",
+      "proyecto_id": "PRY-005",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "INSTALACION DE FAENAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 107,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          7205,
+          7311
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f2cd9a128bcdd697",
+      "proyecto_id": "PRY-005",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "RESUPRE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 328,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6877,
+          7204
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-08b7208b9e4d1e08",
+      "proyecto_id": "PRY-005",
+      "capitulo": "SEDE SOCIAL",
+      "subcapitulo": "SALA TEA 70.29 M2",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 477,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5176,
+          5652
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-235cc72641b03af7",
+      "proyecto_id": "PRY-005",
+      "capitulo": "SEDE SOCIAL",
+      "subcapitulo": "SEDE SOCIAL 70.29 M2",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 448,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4728,
+          5175
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-7822201b9b5e086c",
+      "proyecto_id": "PRY-005",
+      "capitulo": "SUBSIDIOS COMPLEMENTARIOS",
+      "subcapitulo": "SUBSIDIO TERCER QUINTIL",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 1,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4727,
+          4727
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-0136463398829617",
+      "proyecto_id": "PRY-005",
+      "capitulo": "SUBSIDIOS COMPLEMENTARIOS",
+      "subcapitulo": "SUBSIDIOS DISCAPACITADOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 11,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4716,
+          4726
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-8984e2313f5e9c21",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ADICIONALES LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 276,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6305,
+          6580
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-52187a650ff7949c",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 145,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5653,
+          5797
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-4841fced5b04866d",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUAS LLUVIAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 126,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5972,
+          6097
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-c32c6980ec7bee8e",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 174,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5798,
+          5971
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-1bd6a5526a8741c3",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "COLECTOR",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 65,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6812,
+          6876
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f029da36311fe1f0",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "EQUIPAMIENTOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 166,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6581,
+          6746
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-42b5a7c096d55b3f",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "IMIV",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 65,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6747,
+          6811
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-e9f0c973f2553d57",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "MODIFICACIÓN DE CAUCE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 99,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6206,
+          6304
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f7c6373b8f79c381",
+      "proyecto_id": "PRY-005",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 108,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6098,
+          6205
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-7763920587f11dfa",
+      "proyecto_id": "PRY-005",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA PEUMO 100 UF",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": 1,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 687,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4029,
+          4715
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-cdbd572582707d1a",
+      "proyecto_id": "PRY-005",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA PEUMO 80 UF",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": 2,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 654,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          3375,
+          4028
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 15,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Brisas de Pencahue",
+          "fuente_batalla_id": "F-5ee6e2d317a3844b",
+          "hoja_batalla": "PEUMO 80 UF",
+          "factores_filas_csv": [
+            15
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0025
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-43a783f984c8c814",
+      "proyecto_id": "PRY-005",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA QUILLAY",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 3,
+      "factores_distintos_fuente": [
+        "3"
+      ],
+      "n_viv_interno": 3,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 821,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          822
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 12,
+          "factor_catalogo": 3.0,
+          "nombre_proyecto_catalogo": "Brisas de Pencahue",
+          "fuente_batalla_id": "F-5ee6e2d317a3844b",
+          "hoja_batalla": "QUILLAY",
+          "factores_filas_csv": [
+            12
+          ],
+          "ratio_mediano": [
+            3.0
+          ],
+          "cv": [
+            0.0019
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-eaa635c8c13027e6",
+      "proyecto_id": "PRY-005",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA QUILLAY AMPLIADA",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": 1,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 862,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1659,
+          2520
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-cafbe20d6b35eac3",
+      "proyecto_id": "PRY-005",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO QUILLAY",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 91,
+      "factores_distintos_fuente": [
+        "91"
+      ],
+      "n_viv_interno": 91,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 836,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          823,
+          1658
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 13,
+          "factor_catalogo": 91.0,
+          "nombre_proyecto_catalogo": "Brisas de Pencahue",
+          "fuente_batalla_id": "F-5ee6e2d317a3844b",
+          "hoja_batalla": "QUILLAY~2",
+          "factores_filas_csv": [
+            13
+          ],
+          "ratio_mediano": [
+            91.0
+          ],
+          "cv": [
+            0.0002
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-bf728b7949e4ab45",
+      "proyecto_id": "PRY-005",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO QUILLAY 20 UF",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 5,
+      "factores_distintos_fuente": [
+        "5"
+      ],
+      "n_viv_interno": 5,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 854,
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2521,
+          3374
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 14,
+          "factor_catalogo": 5.0,
+          "nombre_proyecto_catalogo": "Brisas de Pencahue",
+          "fuente_batalla_id": "F-5ee6e2d317a3844b",
+          "hoja_batalla": "QUILLAY 20 UF",
+          "factores_filas_csv": [
+            14
+          ],
+          "ratio_mediano": [
+            5.0
+          ],
+          "cv": [
+            0.0008
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-1d4714eca31d0390",
+      "proyecto_id": "PRY-006",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "INSTALACION DE FAENAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 102,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          280,
+          381
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-42b3edcba70948e6",
+      "proyecto_id": "PRY-006",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "RESUPRE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 278,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          279
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-62492f17bd10d74b",
+      "proyecto_id": "PRY-006",
+      "capitulo": "SEDES SOCIALES",
+      "subcapitulo": "SEDE SOCIAL 101,25 M2",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 4,
+      "factores_distintos_fuente": [
+        "4"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 461,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2025,
+          2485
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 22,
+          "factor_catalogo": 4.0,
+          "nombre_proyecto_catalogo": "Brisas de Loncomilla",
+          "fuente_batalla_id": "F-6abdc204d2105013",
+          "hoja_batalla": "SEDE SOCIAL 101,25 M2",
+          "factores_filas_csv": [
+            22
+          ],
+          "ratio_mediano": [
+            4.0
+          ],
+          "cv": [
+            0.0042
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-1892f493e3d7157e",
+      "proyecto_id": "PRY-006",
+      "capitulo": "SUBSIDIOS COMPLEMENTARIOS",
+      "subcapitulo": "SUBSIDIO TERCER QUINTIL",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 1,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2495,
+          2495
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f7c2703bc05a348b",
+      "proyecto_id": "PRY-006",
+      "capitulo": "SUBSIDIOS COMPLEMENTARIOS",
+      "subcapitulo": "SUBSIDIOS DISCAPACITADOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 9,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2486,
+          2494
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-baa297d788c6756b",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ADICIONALES LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 270,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1631,
+          1900
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-bcebb9a6ab685f13",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 140,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          382,
+          521
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-ef8736952a3ce8a9",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE REFUERZO AV. CHORRILLOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 115,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          522,
+          636
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-22ceb959de80b30f",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUAS LLUVIAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 146,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          881,
+          1026
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-467d8662ea00e35a",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          637,
+          758
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-66e716528710ea8a",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO REFUERZO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          759,
+          880
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-4cb99bd72ae48ed6",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AREAS VERDES Y EQUIPAMIENTOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 68,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1563,
+          1630
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-ddcc365e75ca975c",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "IMIV",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 49,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1288,
+          1336
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-a3337bd1e01da58e",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "MODIFICACION DE CAUCE OBRA MAYOR",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 41,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1901,
+          1941
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-928c51a2c97becb0",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "MODIFICACION DE CAUCE OBRA MENOR",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 83,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1942,
+          2024
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-bfde8630df935e99",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 139,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1027,
+          1165
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-d09b25b91968a0bd",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION ENSANCHE AV. CHORRILLOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1166,
+          1287
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-4e8ecee147d1b297",
+      "proyecto_id": "PRY-006",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PEAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 226,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1337,
+          1562
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-f07c5b2d732335ed",
+      "proyecto_id": "PRY-006",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA MAITEN",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 25,
+      "factores_distintos_fuente": [
+        "25"
+      ],
+      "n_viv_interno": 25,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 797,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2496,
+          3292
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 16,
+          "factor_catalogo": 25.0,
+          "nombre_proyecto_catalogo": "Brisas de Loncomilla",
+          "fuente_batalla_id": "F-6abdc204d2105013",
+          "hoja_batalla": "MAITEN",
+          "factores_filas_csv": [
+            16
+          ],
+          "ratio_mediano": [
+            25.0
+          ],
+          "cv": [
+            0.0011
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-1474a4d7db75d039",
+      "proyecto_id": "PRY-006",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA PEUMO 80 UF",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 7,
+      "factores_distintos_fuente": [
+        "7"
+      ],
+      "n_viv_interno": 7,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 651,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5763,
+          6413
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 21,
+          "factor_catalogo": 7.0,
+          "nombre_proyecto_catalogo": "Brisas de Loncomilla",
+          "fuente_batalla_id": "F-6abdc204d2105013",
+          "hoja_batalla": "PEUMO 80 UF",
+          "factores_filas_csv": [
+            20
+          ],
+          "ratio_mediano": [
+            7.0
+          ],
+          "cv": [
+            0.0047
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-31585f89b59c0f61",
+      "proyecto_id": "PRY-006",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA PEUMO 80 UF AMPLIADA",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": 1,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 689,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6414,
+          7102
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-9d3cf56f8242302f",
+      "proyecto_id": "PRY-006",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MAITEN",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 185,
+      "factores_distintos_fuente": [
+        "185"
+      ],
+      "n_viv_interno": 185,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 806,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          3293,
+          4098
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 17,
+          "factor_catalogo": 185.0,
+          "nombre_proyecto_catalogo": "Brisas de Loncomilla",
+          "fuente_batalla_id": "F-6abdc204d2105013",
+          "hoja_batalla": "MAITEN~2",
+          "factores_filas_csv": [
+            17
+          ],
+          "ratio_mediano": [
+            185.0
+          ],
+          "cv": [
+            0.0003
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-f2a4e27314b1ad72",
+      "proyecto_id": "PRY-006",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MAITEN 20 UF",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 12,
+      "factores_distintos_fuente": [
+        "12"
+      ],
+      "n_viv_interno": 12,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 830,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4933,
+          5762
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 19,
+          "factor_catalogo": 12.0,
+          "nombre_proyecto_catalogo": "Brisas de Loncomilla",
+          "fuente_batalla_id": "F-6abdc204d2105013",
+          "hoja_batalla": "MAITEN 20 UF",
+          "factores_filas_csv": [
+            19
+          ],
+          "ratio_mediano": [
+            12.0
+          ],
+          "cv": [
+            0.0001
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-ee4d08884c28c396",
+      "proyecto_id": "PRY-006",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MAITEN AMPLIADA",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 3,
+      "factores_distintos_fuente": [
+        "3"
+      ],
+      "n_viv_interno": 3,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 834,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4099,
+          4932
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 18,
+          "factor_catalogo": 3.0,
+          "nombre_proyecto_catalogo": "Brisas de Loncomilla",
+          "fuente_batalla_id": "F-6abdc204d2105013",
+          "hoja_batalla": "MAITEN AMPLIADA",
+          "factores_filas_csv": [
+            18
+          ],
+          "ratio_mediano": [
+            3.0
+          ],
+          "cv": [
+            0.0041
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-203935e13fad2a9b",
+      "proyecto_id": "PRY-006",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MAITEN PREFABRICADA",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 46,
+      "factores_distintos_fuente": [
+        "46"
+      ],
+      "n_viv_interno": 46,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 776,
+      "fuente_id": "F-dc6cf18e091521d0",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          7103,
+          7878
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 20,
+          "factor_catalogo": 46.0,
+          "nombre_proyecto_catalogo": "Brisas de Loncomilla",
+          "fuente_batalla_id": "F-6abdc204d2105013",
+          "hoja_batalla": "MAITEN PREFABRICADA",
+          "factores_filas_csv": [
+            21
+          ],
+          "ratio_mediano": [
+            46.0
+          ],
+          "cv": [
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-7c41a8040c3381ae",
+      "proyecto_id": "PRY-007",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "INSTALACION DE FAENAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 107,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2590,
+          2696
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-a3e19543974704d0",
+      "proyecto_id": "PRY-007",
+      "capitulo": "RESUPRE",
+      "subcapitulo": "RESUPRE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 325,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2265,
+          2589
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-db8d6354025b0e81",
+      "proyecto_id": "PRY-007",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ADICIONALES LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 74,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2191,
+          2264
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-e9cffaec3c29fbbb",
+      "proyecto_id": "PRY-007",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 113,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1831,
+          1943
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-a8a882e66b32de3e",
+      "proyecto_id": "PRY-007",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1944,
+          2065
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-c43e74975bcd70de",
+      "proyecto_id": "PRY-007",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "MITIGACIONES VIALES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 9,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2182,
+          2190
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-12f62e0ea8ab61af",
+      "proyecto_id": "PRY-007",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 116,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2066,
+          2181
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-5f6c9fa1c2d921fe",
+      "proyecto_id": "PRY-007",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MALAGA II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 6,
+      "factores_distintos_fuente": [
+        "6"
+      ],
+      "n_viv_interno": 6,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 934,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          935
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 23,
+          "factor_catalogo": 6.0,
+          "nombre_proyecto_catalogo": "Parque Bellavista III",
+          "fuente_batalla_id": "F-d4594efdfda1beb2",
+          "hoja_batalla": "MALAGA II",
+          "factores_filas_csv": [
+            23
+          ],
+          "ratio_mediano": [
+            6.0
+          ],
+          "cv": [
+            0.0002
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-2e16b931fdc5aa34",
+      "proyecto_id": "PRY-007",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO TOLEDO II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 9,
+      "factores_distintos_fuente": [
+        "9"
+      ],
+      "n_viv_interno": 9,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 895,
+      "fuente_id": "F-a6bfb79861749e11",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          936,
+          1830
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 24,
+          "factor_catalogo": 9.0,
+          "nombre_proyecto_catalogo": "Parque Bellavista III",
+          "fuente_batalla_id": "F-d4594efdfda1beb2",
+          "hoja_batalla": "TOLEDO II",
+          "factores_filas_csv": [
+            24
+          ],
+          "ratio_mediano": [
+            9.0
+          ],
+          "cv": [
+            0.0001
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-4b80d4f87822239f",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "ADICIONALES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 7,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5837,
+          5843
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-693ce1e29331d34e",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "AISLACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 4,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5539,
+          5542
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-7c253b7dcd1ff685",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "ALBAÑILERIA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 10,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5492,
+          5501
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-906cd98d323e5c1f",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "ARTEFACTOS SANITARIOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 12,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5774,
+          5785
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-f38308bf85afe921",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "ASEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 6,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5682,
+          5687
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-48d72dba1d11f9f5",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "CIELO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 14,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5543,
+          5556
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-e4f19048f21f4037",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "ESTRUCTURA DE TECHUMBRE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 24,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5502,
+          5525
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-eb2d1e9a8d054fa1",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "FUNDACION CORRIDA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 20,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5472,
+          5491
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-0b8da3256e6d8fcc",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "HOJALATERIA CANALES Y BAJADAS ALL",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 4,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5607,
+          5610
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-76475bdfb51e1dda",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "INST. AGUA POTABLE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 52,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5688,
+          5739
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-81dad2844a0ea22a",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "INST. ALCANTARILLADO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 34,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5740,
+          5773
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-37fc45d50c41eb98",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "INST. ELECTRICA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 6,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5786,
+          5791
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-212e510e3e9728ac",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "MEJORAMIENTO INT. Y CAMA DE RIPIO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 7,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5526,
+          5532
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-dbe92aa9f686829c",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "MOLDURAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 10,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5636,
+          5645
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-07035a7fba41b8b7",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "OBRAS EXTERIORES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 45,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5792,
+          5836
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-5d3e9a57bcffa176",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "PAVIMENTOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 2,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5680,
+          5681
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-39ff3345923fc684",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "PINTURA",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 34,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5646,
+          5679
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-39293294e32474ba",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "PUERTAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 14,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5611,
+          5624
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-db36908f8dadd628",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "RADIER",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 6,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5533,
+          5538
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-c084b5329dbb2c33",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "TABIQUE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 39,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5557,
+          5595
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-2ab0fd75c0faa643",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "TERMINACION EXTERIORES",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 11,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5596,
+          5606
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-0f5a25997f539b7c",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "TRABAJOS PREVIOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 6,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5466,
+          5471
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-025ba3be375a3ed7",
+      "proyecto_id": "PRY-008",
+      "capitulo": "LOCAL COMERCIAL",
+      "subcapitulo": "VENTANAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 2,
+      "factores_distintos_fuente": [
+        "2"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 11,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5625,
+          5635
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 25,
+          "factor_catalogo": 2.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "LOCAL COMERCIAL",
+          "factores_filas_csv": [
+            25
+          ],
+          "ratio_mediano": [
+            2.0
+          ],
+          "cv": [
+            0.0015
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-77c848c8de46d3be",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ADICIONALES LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 300,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6615,
+          6914
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-8f7d2e534c2d472e",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 184,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          5844,
+          6027
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-b802158c15ab6729",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUAS LLUVIAS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 150,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6150,
+          6299
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-4f84df95385cbcdf",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 122,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6028,
+          6149
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-fcd383c1295c0cdd",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AREAS VERDES Y EQUIPAMIENTOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 93,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6522,
+          6614
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-d797e161cefdc9cc",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "CANALIZACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 15,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6451,
+          6465
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-c24dc848ba0b76d2",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "IMIV",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 56,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6466,
+          6521
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-5582d23b170207a3",
+      "proyecto_id": "PRY-008",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 151,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          6300,
+          6450
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-92a43b362008b602",
+      "proyecto_id": "PRY-008",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA OTTAWA",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": 1,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 946,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1901,
+          2846
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-0e364979b8f23d67",
+      "proyecto_id": "PRY-008",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA PEUMO",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": 1,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 760,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          4706,
+          5465
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-83793697681b6834",
+      "proyecto_id": "PRY-008",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO DUBLIN",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": 1,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 959,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2847,
+          3805
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-59680aea6671aff8",
+      "proyecto_id": "PRY-008",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO MALAGA II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 14,
+      "factores_distintos_fuente": [
+        "14"
+      ],
+      "n_viv_interno": 14,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 939,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          962,
+          1900
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 27,
+          "factor_catalogo": 14.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "MALAGA II",
+          "factores_filas_csv": [
+            27
+          ],
+          "ratio_mediano": [
+            14.0
+          ],
+          "cv": [
+            0.0001
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-5ba784824a26c26a",
+      "proyecto_id": "PRY-008",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO PRAGA II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 13,
+      "factores_distintos_fuente": [
+        "13"
+      ],
+      "n_viv_interno": 13,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 960,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          961
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 26,
+          "factor_catalogo": 13.0,
+          "nombre_proyecto_catalogo": "Viñedos de Rauquen",
+          "fuente_batalla_id": "F-8137c7aec19a5ef8",
+          "hoja_batalla": "PRAGA II",
+          "factores_filas_csv": [
+            26
+          ],
+          "ratio_mediano": [
+            13.0
+          ],
+          "cv": [
+            0.0001
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-0331173c2eadb912",
+      "proyecto_id": "PRY-008",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "PAREO TOLEDO II",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_pareada",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": 1,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 900,
+      "fuente_id": "F-b7564c0735d3969a",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          3806,
+          4705
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-8e2d2ae26747c797",
+      "proyecto_id": "PRY-009",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ADICIONALES LOTEO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 318,
+      "fuente_id": "F-13adbe78e72c8a45",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1993,
+          2310
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-39cf82c7870bfab9",
+      "proyecto_id": "PRY-009",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AGUA POTABLE",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 118,
+      "fuente_id": "F-13adbe78e72c8a45",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1558,
+          1675
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-b5a2f9c0ed5f7a48",
+      "proyecto_id": "PRY-009",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "ALCANTARILLADO",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 171,
+      "fuente_id": "F-13adbe78e72c8a45",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1676,
+          1846
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-d1e80e3be5dbb4f8",
+      "proyecto_id": "PRY-009",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "AREAS VERDES Y EQUIPAMIENTOS",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 37,
+      "fuente_id": "F-13adbe78e72c8a45",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1956,
+          1992
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-469d4b0102f2cf79",
+      "proyecto_id": "PRY-009",
+      "capitulo": "URBANIZACION",
+      "subcapitulo": "PAVIMENTACION",
+      "tipo_agrupacion": "agrupacion_presupuestaria",
+      "categoria_propuesta": "no_aplica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 1,
+      "factores_distintos_fuente": [
+        "1"
+      ],
+      "n_viv_interno": null,
+      "estado_factor": "solo_presto",
+      "cantidad_filas_recursos": 109,
+      "fuente_id": "F-13adbe78e72c8a45",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          1847,
+          1955
+        ]
+      ],
+      "contrastes_historicos": []
+    },
+    {
+      "agrupacion_id": "G-966d2fd16d7019d9",
+      "proyecto_id": "PRY-009",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA LISBOA",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 22,
+      "factores_distintos_fuente": [
+        "22"
+      ],
+      "n_viv_interno": 22,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 802,
+      "fuente_id": "F-13adbe78e72c8a45",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          2,
+          803
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 28,
+          "factor_catalogo": 22.0,
+          "nombre_proyecto_catalogo": "Parque San Valentín II",
+          "fuente_batalla_id": "F-59f45b33a61d0efa",
+          "hoja_batalla": "LISBOA",
+          "factores_filas_csv": [
+            28
+          ],
+          "ratio_mediano": [
+            22.0
+          ],
+          "cv": [
+            0.0001
+          ]
+        }
+      ]
+    },
+    {
+      "agrupacion_id": "G-b234c1476eff5c1c",
+      "proyecto_id": "PRY-009",
+      "capitulo": "VIVIENDAS",
+      "subcapitulo": "CASA MOSCU",
+      "tipo_agrupacion": "tipologia_residencial",
+      "categoria_propuesta": "vivienda_unica",
+      "criterio_categoria": "Etiqueta literal CASA/PAREO bajo Capitulo VIVIENDAS; no confirma clasificación oficial",
+      "factor_observado": 16,
+      "factores_distintos_fuente": [
+        "16"
+      ],
+      "n_viv_interno": 16,
+      "estado_factor": "coincide_catalogo_y_ratio_historico",
+      "cantidad_filas_recursos": 754,
+      "fuente_id": "F-13adbe78e72c8a45",
+      "hoja": "Recursos",
+      "columna_factor": "N Viv. (Factor)",
+      "filas_excel": [
+        [
+          804,
+          1557
+        ]
+      ],
+      "contrastes_historicos": [
+        {
+          "catalogo_fila_csv": 29,
+          "factor_catalogo": 16.0,
+          "nombre_proyecto_catalogo": "Parque San Valentín II",
+          "fuente_batalla_id": "F-59f45b33a61d0efa",
+          "hoja_batalla": "MOSCU",
+          "factores_filas_csv": [
+            29
+          ],
+          "ratio_mediano": [
+            16.0
+          ],
+          "cv": [
+            0.0006
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "variable_id": "presto-a99be24cff793a40",
+      "nombre_fuente": "Tipo",
+      "origen": "real",
+      "tipo": "Categórica nominal",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Categoría general del recurso.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 2,
+      "definicion_historica": "Categoría general del recurso.",
+      "nota_historica_no_revalidada": "",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "presto-56fa91fc52986208",
+      "nombre_fuente": "Familia",
+      "origen": "real",
+      "tipo": "Categórica nominal",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Familia del recurso; su código puede contener letras y números.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 3,
+      "definicion_historica": "Familia del recurso; su código puede contener letras y números.",
+      "nota_historica_no_revalidada": "86 familias observadas. La dependencia Familia a Tipo se comprueba en las tablas del EDA.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[5] Stević & Merima (2021)"
+    },
+    {
+      "variable_id": "presto-52830ccbbc927459",
+      "nombre_fuente": "Capitulo",
+      "origen": "real",
+      "tipo": "Categórica nominal",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Etiqueta del capítulo registrada en el archivo.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 4,
+      "definicion_historica": "Etiqueta del capítulo registrada en el archivo.",
+      "nota_historica_no_revalidada": "Su significado debe validarse con la documentación de origen.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[3] Castillo Rodríguez et al. (2022)"
+    },
+    {
+      "variable_id": "presto-77b203c88d97efce",
+      "nombre_fuente": "Capitulos",
+      "origen": "real",
+      "tipo": "Categórica nominal",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Subcapítulo que puede representar una tipología u otra división técnica.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 5,
+      "definicion_historica": "Subcapítulo que puede representar una tipología u otra división técnica.",
+      "nota_historica_no_revalidada": "No identifica siempre una vivienda ni determina universalmente Capitulo; revisar contexto del archivo.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[6] Limbong et al. (2013)"
+    },
+    {
+      "variable_id": "presto-b28d332964e40ec6",
+      "nombre_fuente": "Agrupacion",
+      "origen": "real",
+      "tipo": "Categórica nominal",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Grupo de partidas dentro de una tipología. Nivel 3 de la jerarquía.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 6,
+      "definicion_historica": "Grupo de partidas dentro de una tipología. Nivel 3 de la jerarquía.",
+      "nota_historica_no_revalidada": "2402 nulos (5.566%); su causa requiere contexto.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[3] Castillo Rodríguez et al. (2022)"
+    },
+    {
+      "variable_id": "presto-ca7b1eac72391db0",
+      "nombre_fuente": "Cod. Partida",
+      "origen": "real",
+      "tipo": "ID / texto",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Código de partida exportado; se repite entre recursos y contextos.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 7,
+      "definicion_historica": "Código de partida exportado; se repite entre recursos y contextos.",
+      "nota_historica_no_revalidada": "2414 códigos distintos. Los prefijos son descriptivos; el cruce con otras fuentes requiere clasificación contextual.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "presto-4d1dcba9bedf5894",
+      "nombre_fuente": "Partida",
+      "origen": "real",
+      "tipo": "Texto",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Nombre de la partida de obra.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 8,
+      "definicion_historica": "Nombre de la partida de obra.",
+      "nota_historica_no_revalidada": "",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[3] Castillo Rodríguez et al. (2022)"
+    },
+    {
+      "variable_id": "presto-73bbe076593cc32c",
+      "nombre_fuente": "Codigo",
+      "origen": "real",
+      "tipo": "ID / texto",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Código del recurso exportado; no constituye una clave única de fila.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 9,
+      "definicion_historica": "Código del recurso exportado; no constituye una clave única de fila.",
+      "nota_historica_no_revalidada": "3285 códigos distintos. Revisar archivo, partida, jerarquía, unidades y descripciones antes de unir tablas.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "presto-48592d1a3e5ecc55",
+      "nombre_fuente": "Descripcion",
+      "origen": "real",
+      "tipo": "Texto",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Nombre del recurso (material, mano de obra, máquina).",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 10,
+      "definicion_historica": "Nombre del recurso (material, mano de obra, máquina).",
+      "nota_historica_no_revalidada": "",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "cantidad",
+      "nombre_fuente": "Cantidad",
+      "origen": "real",
+      "tipo": "numero",
+      "unidad": "según Unidad de la fuente",
+      "granularidad": "recurso dentro de partida y tipología de proyecto",
+      "definicion": "Cantidad del recurso por unidad base de la partida según diccionario existente.",
+      "fuente": "src/15_diccionario_variables.py; Presto",
+      "regla": "Conservar valor y unidad originales; validar alcance antes de agregar.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 11,
+      "definicion_historica": "Cantidad del recurso por unidad base de la partida.",
+      "nota_historica_no_revalidada": "5576 ceros (12.920%) en el consolidado completo. No se asume su causa. Comparar cantidades dentro de unidades compatibles.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[6] Limbong et al. (2013)"
+    },
+    {
+      "variable_id": "presto-577d46e172d09aa6",
+      "nombre_fuente": "Unidad",
+      "origen": "real",
+      "tipo": "Categórica",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Unidad de medida del recurso.",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 12,
+      "definicion_historica": "Unidad de medida del recurso.",
+      "nota_historica_no_revalidada": "Se conservan las etiquetas originales. Las variantes se detectan en eda_presto_03c_categoricas_variantes.csv; no se homologan automáticamente.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "presto-97ffaef8ee973049",
+      "nombre_fuente": "Precio Unit. ($)",
+      "origen": "real",
+      "tipo": "Numérica continua",
+      "unidad": "CLP por unidad del recurso",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Precio unitario del recurso en pesos chilenos (CLP).",
+      "fuente": "data/processed/diccionario_presto.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 13,
+      "definicion_historica": "Precio unitario del recurso en pesos chilenos (CLP).",
+      "nota_historica_no_revalidada": "Valor exportado en CLP. Se usa en la comprobación aritmética, sin sustituir los importes originales.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[8] Kar & Jha (2021)"
+    },
+    {
+      "variable_id": "importe",
+      "nombre_fuente": "Importe ($)",
+      "origen": "real",
+      "tipo": "numero",
+      "unidad": "CLP",
+      "granularidad": "recurso dentro de partida y tipología de proyecto",
+      "definicion": "Importe de origen antes del factor N Viv.",
+      "fuente": "src/15_diccionario_variables.py; Presto",
+      "regla": "Conservar importe de origen. Una discrepancia con Cantidad por Precio Unitario no demuestra su causa; no atribuirla automáticamente a merma o rendimiento.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 14,
+      "definicion_historica": "Costo total del recurso en la partida, antes del factor N Viv.",
+      "nota_historica_no_revalidada": "5195 diferencias mayores a 1 CLP entre 43158 filas evaluables. Se conserva el monto exportado por trazabilidad; no prueba merma ni rendimiento.",
+      "formula_historica": "Relación evaluada: Cantidad × Precio Unit.; causa de diferencias no demostrada.",
+      "referencias_historicas_no_verificadas": "[8] Kar & Jha (2021)"
+    },
+    {
+      "variable_id": "n_viv",
+      "nombre_fuente": "N Viv. (Factor)",
+      "origen": "real",
+      "tipo": "numero",
+      "unidad": "vivienda según criterio interno",
+      "granularidad": "proyecto y tipología residencial",
+      "definicion": "Número de viviendas según criterio interno de Constructora Independencia: un pareo completo cuenta como una unidad y cada departamento como una vivienda.",
+      "fuente": "Presto; conservar encabezado original y ubicación al integrar",
+      "regla": "El factor también aparece en obras no residenciales: no equivale siempre a viviendas. Contar una sola vez por tipología residencial; no duplicar pareos. Las cantidades oficiales de viviendas de los edificios siguen pendientes.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 15,
+      "definicion_historica": "Factor de repetición exportado por contexto del presupuesto.",
+      "nota_historica_no_revalidada": "Puede representar pareos, casas u otros elementos; no se interpreta automáticamente como número de viviendas ni se suma por fila.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[6] Limbong et al. (2013), [7] Widhiawati et al. (2022)"
+    },
+    {
+      "variable_id": "cantidad_total",
+      "nombre_fuente": "Cantidad Total",
+      "origen": "derivada",
+      "tipo": "numero",
+      "unidad": "según Unidad de la fuente",
+      "granularidad": "recurso dentro de partida y tipología de proyecto",
+      "definicion": "Cantidad escalada por el factor de su tipología.",
+      "fuente": "src/15_diccionario_variables.py",
+      "regla": "Cantidad × N Viv. (Factor); pendiente de integración y validación.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 16,
+      "definicion_historica": "Cantidad del recurso a nivel proyecto completo.",
+      "nota_historica_no_revalidada": "94.003% coincide con tolerancia 0,01 de la unidad de cada fila. Escenario de redondeo informado por separado; umbral diagnóstico, no aceptación contractual.",
+      "formula_historica": "Cantidad × N Viv. (Factor)",
+      "referencias_historicas_no_verificadas": "[6] Limbong et al. (2013)"
+    },
+    {
+      "variable_id": "importe_total",
+      "nombre_fuente": "Importe Total ($)",
+      "origen": "derivada",
+      "tipo": "numero",
+      "unidad": "CLP",
+      "granularidad": "recurso dentro de partida y tipología de proyecto",
+      "definicion": "Importe escalado por el factor de su tipología.",
+      "fuente": "src/15_diccionario_variables.py",
+      "regla": "Importe ($) × N Viv. (Factor); pendiente de integración y validación.",
+      "sistema": "presto",
+      "fuente_diccionario_id": "F-c2373835d6af7e55",
+      "fila_diccionario_csv": 17,
+      "definicion_historica": "Costo total del recurso a nivel proyecto completo.",
+      "nota_historica_no_revalidada": "91.306% coincide con tolerancia 1 CLP. No se atribuye la diferencia al arrastre de Importe; se utilizan todas las filas.",
+      "formula_historica": "Importe ($) × N Viv. (Factor)",
+      "referencias_historicas_no_verificadas": "[8] Kar & Jha (2021)"
+    },
+    {
+      "variable_id": "batalla-3753195475098adb",
+      "nombre_fuente": "Recurso",
+      "origen": "real",
+      "tipo": "ID / texto",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Código del recurso o de la partida, según el tipo de fila.",
+      "fuente": "data/processed/diccionario_batalla.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "batalla",
+      "fuente_diccionario_id": "F-67d382808c5bcf3e",
+      "fila_diccionario_csv": 2,
+      "definicion_historica": "Código del recurso o de la partida, según el tipo de fila.",
+      "nota_historica_no_revalidada": "MEZCLA DOS TIPOS DE CÓDIGOS: (a) Recursos con familia Presto (CCA, CMA, DZ, etc.) = 917 códigos únicos, coinciden 100% con 'Codigo' de Presto; (b) Partidas (ECO, DS, EST, URB) = 1,405 códigos únicos, coinciden 98.51% con 'Cod. Partida' de Presto. Cobertura total Presto↔Batalla: 99.10% (2,301 de 2,322 códigos). Los 21 restantes son familias C97/C98/C99 no presentes en las hojas 'Recursos'.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "batalla-d625e37c2da3dc14",
+      "nombre_fuente": "Descripción",
+      "origen": "real",
+      "tipo": "Texto",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Nombre del recurso o partida.",
+      "fuente": "data/processed/diccionario_batalla.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "batalla",
+      "fuente_diccionario_id": "F-67d382808c5bcf3e",
+      "fila_diccionario_csv": 3,
+      "definicion_historica": "Nombre del recurso o partida.",
+      "nota_historica_no_revalidada": "",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "batalla-577d46e172d09aa6",
+      "nombre_fuente": "Unidad",
+      "origen": "real",
+      "tipo": "Categórica",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Unidad de medida del recurso.",
+      "fuente": "data/processed/diccionario_batalla.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "batalla",
+      "fuente_diccionario_id": "F-67d382808c5bcf3e",
+      "fila_diccionario_csv": 4,
+      "definicion_historica": "Unidad de medida del recurso.",
+      "nota_historica_no_revalidada": "VERIFICADO: coincide 939/939 (100%) con la Unidad de Presto para los recursos comunes. Presenta 2 nulos de 23,035 filas (0.01%).",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[4] Ren, Anumba & Tah (2011)"
+    },
+    {
+      "variable_id": "batalla-46a27f4299360020",
+      "nombre_fuente": "Cantidad",
+      "origen": "real",
+      "tipo": "Numérica continua",
+      "unidad": "según Unidad de la fila",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Cantidad del recurso por unidad base de la partida.",
+      "fuente": "data/processed/diccionario_batalla.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "batalla",
+      "fuente_diccionario_id": "F-67d382808c5bcf3e",
+      "fila_diccionario_csv": 5,
+      "definicion_historica": "Cantidad del recurso por unidad base de la partida.",
+      "nota_historica_no_revalidada": "Coincide con la Cantidad del Presto para los mismos códigos.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "[6] Limbong et al. (2013)"
+    },
+    {
+      "variable_id": "batalla-cf548739e8c845f5",
+      "nombre_fuente": "Validación",
+      "origen": "real",
+      "tipo": "Categórica (3 valores posibles)",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Estado de validación del recurso dentro de la partida.",
+      "fuente": "data/processed/diccionario_batalla.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "batalla",
+      "fuente_diccionario_id": "F-67d382808c5bcf3e",
+      "fila_diccionario_csv": 6,
+      "definicion_historica": "Estado de validación del recurso dentro de la partida.",
+      "nota_historica_no_revalidada": "En la muestra aparece 100% vacía (0 de 23,035 valores no vacíos). Brecha a levantar en Etapa 01.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "No aparece en la literatura revisada; columna interna de la empresa"
+    },
+    {
+      "variable_id": "batalla-bb2b603dc26346d7",
+      "nombre_fuente": "Observación",
+      "origen": "real",
+      "tipo": "Texto",
+      "unidad": "no aplica (texto o categoría)",
+      "granularidad": "recurso dentro de partida, tipología y proyecto",
+      "definicion": "Comentario libre del validador.",
+      "fuente": "data/processed/diccionario_batalla.csv",
+      "regla": "Conservar valores y encabezado de origen; no agregar sin validar unidad y granularidad.",
+      "sistema": "batalla",
+      "fuente_diccionario_id": "F-67d382808c5bcf3e",
+      "fila_diccionario_csv": 7,
+      "definicion_historica": "Comentario libre del validador.",
+      "nota_historica_no_revalidada": "En la muestra aparece 100% vacía (0 de 23,035 valores no vacíos). Brecha a levantar en Etapa 01.",
+      "formula_historica": "",
+      "referencias_historicas_no_verificadas": "No aparece en la literatura revisada; columna interna de la empresa"
+    }
+  ],
+  "fuentes": [
+    {
+      "fuente_id": "F-f15eba4ba83c4d58",
+      "ruta": "config/maestro/proyectos.json",
+      "sha256": "13f26743ca3c618d5e69f884c800b2eb34c3ae2e2c740faec04b4e281acc0f98"
+    },
+    {
+      "fuente_id": "F-45a51617cbdca676",
+      "ruta": "config/maestro/variables.json",
+      "sha256": "82ec1edcedc514978994a04ac04ea0106c42d11317b7ccf4a7f1971283e4c27d"
+    },
+    {
+      "fuente_id": "F-c580e1a9b73f0cd8",
+      "ruta": "config/maestro/contrato.json",
+      "sha256": "26a43b1d91f558f0f78fa85317ee116c254ccc67582735bb0c2b668602f8ca3e"
+    },
+    {
+      "fuente_id": "F-57e0674715899d7c",
+      "ruta": "data/processed/catalogo_canonico_final.csv",
+      "sha256": "8bf7f4bec5d4cc2b890247b39dd5cbf9e8b6f2358089f210b1a6743980299819"
+    },
+    {
+      "fuente_id": "F-e807bece37535eef",
+      "ruta": "data/interim/factores_encontrados.csv",
+      "sha256": "8b8b1c3734350ea4a71307c91d06b8eeeb0079cd8a9ec891078dc10a36833d16"
+    },
+    {
+      "fuente_id": "F-d26d430d4cb16ed1",
+      "ruta": "data/interim/eda/presto_consolidado.csv",
+      "sha256": "18e49c64d316e035a71bd4aef2a7deafc7fe67b148c446cc0b3116eed85a64c0"
+    },
+    {
+      "fuente_id": "F-6b876b93a6059f56",
+      "ruta": "src/14_catalogo_final.py",
+      "sha256": "3c3fe6071b05b80a4ba31dd5798a5446facd23873c9b0a100819ea8b7b875d34"
+    },
+    {
+      "fuente_id": "F-85fac956a67be865",
+      "ruta": "data/raw/Proyecto 03/Departamentos/Inmobilaria/Recursos_TALCA - HACIENDA LA ESMERALDA - EDIFICIO HACIENDA IV 87 DEPTOS.xlsx",
+      "sha256": "db4b4a6ed6cc65988f4d85e3e207100eeeccb74cbafd546ece17334aef968a48"
+    },
+    {
+      "fuente_id": "F-5c768480064fae4e",
+      "ruta": "data/raw/Proyecto 03/Departamentos/Social con deuda/Recursos_CURICO - EDIFICIO DON SEBASTIAN DE RAQUEN 126 DEPTOS.xlsx",
+      "sha256": "0f64b36b2ffef966eb01b27ddf9c9040ba47cb2b5be1cbd95927d413861e0d64"
+    },
+    {
+      "fuente_id": "F-1b2337eddd09027c",
+      "ruta": "data/raw/Proyecto 03/DS19/Recursos_TALCA - BATALLA DE LIRCAY II - 296 VIV CONTROL.xlsx",
+      "sha256": "d747a55696fda7cd6c6a736adc01be97c60d24416aca0792634af360a53b02f6"
+    },
+    {
+      "fuente_id": "F-854ab5e9d26df4fd",
+      "ruta": "data/raw/Proyecto 03/DS19/Batalla-296.xlsx",
+      "sha256": "5ed4f90ff54c951e40343703c1a5aeaf16978059a301a53c96ad98141f593c2f"
+    },
+    {
+      "fuente_id": "F-a8d7dd851543caeb",
+      "ruta": "data/raw/Proyecto 03/DS19/Recursos_TALCA - PARQUE BICENTENARIO V - 202 VIV.xlsx",
+      "sha256": "59f085be4639415b43daddd39add6840bebf92d7a77e3eb3ad1b6daf647367ce"
+    },
+    {
+      "fuente_id": "F-13953d0e6b4f6fc0",
+      "ruta": "data/raw/Proyecto 03/DS19/Bicentenario V 202.xlsx",
+      "sha256": "b268aae7a44301a4f39867d7fa095b20d56d0a3ac86f825f2affacc4af313234"
+    },
+    {
+      "fuente_id": "F-4aa45c60b1bb7a4a",
+      "ruta": "data/raw/Proyecto 03/DS49/Recursos_PENCAHUE - BRISAS DE PENCAHUE - 199 VIV DS49 - VALIDACIN SBANA.xlsx",
+      "sha256": "4457e689c3f2aa7e6a9553538fb4e3476fc896a3854d2c519cff2176aa592f2c"
+    },
+    {
+      "fuente_id": "F-5ee6e2d317a3844b",
+      "ruta": "data/raw/Proyecto 03/DS49/Pencahue-199.xlsx",
+      "sha256": "7da35c7201356c2d3ccb780b2e986a0035104eb399ad31bdfaf57dbe61363ae2"
+    },
+    {
+      "fuente_id": "F-dc6cf18e091521d0",
+      "ruta": "data/raw/Proyecto 03/DS49/Recursos_SAN JAVIER - BRISAS DE LONCOMILLA - 525 VIV - DS49 V2.xlsx",
+      "sha256": "c85a4373abf1a51740761c43e562c9b9b1247d64bc8a16b0e8b188036e9f1062"
+    },
+    {
+      "fuente_id": "F-6abdc204d2105013",
+      "ruta": "data/raw/Proyecto 03/DS49/San_javier-525.xlsx",
+      "sha256": "c760d3fb2905e6410d4273122d01395ae1922a469dd14900b380f74017e1791e"
+    },
+    {
+      "fuente_id": "F-a6bfb79861749e11",
+      "ruta": "data/raw/Proyecto 03/INMB/Recursos_CURICO - PARQUE BELLAVISTA III - 30 VIV.xlsx",
+      "sha256": "663895940f2d282da089e82beab0126b1b94f203c1ac8c81c4e8a53e496b8d4e"
+    },
+    {
+      "fuente_id": "F-d4594efdfda1beb2",
+      "ruta": "data/raw/Proyecto 03/INMB/bellavista-30.xlsx",
+      "sha256": "d79115064b5a1f9381c8e907185a41845ef2b0272ff44fc64aa8652401c5636d"
+    },
+    {
+      "fuente_id": "F-b7564c0735d3969a",
+      "ruta": "data/raw/Proyecto 03/INMB/Recursos_CURICO - VIEDOS DE RAUQUEN - 55 VIV.xlsx",
+      "sha256": "3c90ad29f6e72067d63bed6d9e34a5fc97eba0b0f4afa4cc496fdc1a1e16f1c2"
+    },
+    {
+      "fuente_id": "F-8137c7aec19a5ef8",
+      "ruta": "data/raw/Proyecto 03/INMB/Rauquen-55.xlsx",
+      "sha256": "a3c19181532c917bf6c48763e46a18e44733fa9ea7978dacaf2358ead8693ab5"
+    },
+    {
+      "fuente_id": "F-13adbe78e72c8a45",
+      "ruta": "data/raw/Proyecto 03/INMB/Recursos_TALCA - CONDOMINIO PARQUE SAN VALENTIN II - 38 VIV.xlsx",
+      "sha256": "bfefd4c8b5ff57fcb6aa4a17ce0e4cf4033d92e7257662443d7df53e0802897e"
+    },
+    {
+      "fuente_id": "F-59f45b33a61d0efa",
+      "ruta": "data/raw/Proyecto 03/INMB/San_valentin_38.xlsx",
+      "sha256": "d96769e45394a8cc149dcef489a0a7d3099dea7efe714441ba58a7d0ed333c1b"
+    },
+    {
+      "fuente_id": "F-c2373835d6af7e55",
+      "ruta": "data/processed/diccionario_presto.csv",
+      "sha256": "ed8f4805af3ebba778735d615b5b38833b69333676936630772e18867f5b2743"
+    },
+    {
+      "fuente_id": "F-67d382808c5bcf3e",
+      "ruta": "data/processed/diccionario_batalla.csv",
+      "sha256": "cee539e26a1122a16b06222f75fb73fa160a707a4f8d4d97885ef2fb6c7ee8bd"
+    }
+  ],
+  "alcance": "Fuentes reales; contraste histórico, no recalculado desde Batalla. Sin simulación ni EDA."
+}

@@ -1,0 +1,32 @@
+{
+  "estado": "Copias analC-ticas anticipatorias reconstruidas",
+  "fecha": "2026-12-02",
+  "regla": "Una orden entra en los resC:menes si y solo si fecha_orden < periodo",
+  "no_modifica": ["data/raw", "data/simulated", "outputs/modelado_v4/base_comun_unidades_v2", "dashboard"],
+  "escenarios": {
+    "base": {
+      "filas": 112230,
+      "ordenes": 14622,
+      "ordenes_mismo_lunes_excluidas": 2220,
+      "filas_con_orden_previa": 71022,
+      "suma_ordenes_maxima": 1,
+      "nuevas": ["cantidad_ordenada_acumulada_previa", "valor_orden_acumulado_previo", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa", "proveedor_ultimo_previo"]
+    },
+    "favorable": {
+      "filas": 99720,
+      "ordenes": 14622,
+      "ordenes_mismo_lunes_excluidas": 1791,
+      "filas_con_orden_previa": 62064,
+      "suma_ordenes_maxima": 1,
+      "nuevas": ["cantidad_ordenada_acumulada_previa", "valor_orden_acumulado_previo", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa", "proveedor_ultimo_previo"]
+    },
+    "adverso": {
+      "filas": 138964,
+      "ordenes": 14622,
+      "ordenes_mismo_lunes_excluidas": 2150,
+      "filas_con_orden_previa": 90447,
+      "suma_ordenes_maxima": 1,
+      "nuevas": ["cantidad_ordenada_acumulada_previa", "valor_orden_acumulado_previo", "plazo_comprometido_promedio_previo", "ordenes_previas_estrictas", "dias_desde_ultima_orden_previa", "proveedor_ultimo_previo"]
+    }
+  }
+}

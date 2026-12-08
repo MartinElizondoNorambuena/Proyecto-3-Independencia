@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "reglas": [
+    {
+      "regla_id": "R01",
+      "categoria": "identidad",
+      "enunciado": "Toda fila debe conservar identificadores estables y enlazables con el Maestro; los textos descriptivos no sustituyen las claves.",
+      "bases_afectadas": ["programacion_obra", "avance_obra", "ordenes_compra", "recepciones", "movimientos_bodega", "consumo_analitico"],
+      "verificacion": "Ausencia de claves nulas, duplicadas o huérfanas según granularidad.",
+      "fundamento": "literatura_y_data_brief",
+      "referencias": ["Ren et al. (2011)", "Güths et al. (2023)", "Data Brief: diccionario común"],
+      "texto_dashboard": "Cada registro mantiene la clave que lo conecta con proyecto, material, partida, tipología y fecha cuando corresponde.",
+      "limitacion": "La simulación supone una homologación que deberá repetirse cuando lleguen las bases reales."
+    },
+    {
+      "regla_id": "R02",
+      "categoria": "unidades",
+      "enunciado": "Solo se comparan o agregan cantidades con la misma unidad canónica; toda conversión requiere un factor explícito y trazable.",
+      "bases_afectadas": ["maestro_presupuesto", "ordenes_compra", "recepciones", "movimientos_bodega", "consumo_analitico"],
+      "verificacion": "Una unidad canónica por material o conversión documentada; rechazo de agregaciones incompatibles.",
+      "fundamento": "data_brief",
+      "referencias": ["Data Brief: aspectos a validar"],
+      "texto_dashboard": "Las cantidades se comparan solo después de homologar sus unidades.",
+      "limitacion": "No se inventarán factores de conversión faltantes."
+    },
+    {
+      "regla_id": "R03",
+      "categoria": "gantt",
+      "enunciado": "La programación y el avance observado son entidades distintas; una fecha planificada no demuestra ejecución.",
+      "bases_afectadas": ["programacion_obra", "avance_obra"],
+      "verificacion": "Campos separados para avance programado y observado; ambos entre 0 y 100 y no decrecientes por actividad.",
+      "fundamento": "data_brief_y_criterio_metodologico",
+      "referencias": ["Data Brief: avance físico", "Limbong et al. (2013)", "Widhiawati et al. (2022)"],
+      "texto_dashboard": "La carta Gantt representa el plan; el seguimiento de avance representa la ejecución simulada.",
+      "limitacion": "La resolución real de la Gantt y del seguimiento aún no ha sido verificada con la constructora."
+    },
+    {
+      "regla_id": "R04",
+      "categoria": "avance",
+      "enunciado": "El avance observado se simula con variación propia y no se calcula directamente desde el consumo.",
+      "bases_afectadas": ["avance_obra", "consumo_analitico"],
+      "verificacion": "El generador de avance no usa cantidad_observada_proxy_periodo como entrada.",
+      "fundamento": "criterio_metodologico",
+      "referencias": ["Data Brief: pregunta estadística principal"],
+      "texto_dashboard": "Avance y consumo se generan con relaciones plausibles, pero sin convertir uno en copia matemática del otro.",
+      "limitacion": "Cualquier asociación hallada describe el escenario simulado, no evidencia real de la empresa."
+    },
+    {
+      "regla_id": "R05",
+      "categoria": "compras",
+      "enunciado": "Una orden de compra, una recepción y una entrada de bodega son eventos distintos y enlazables.",
+      "bases_afectadas": ["ordenes_compra", "recepciones", "movimientos_bodega"],
+      "verificacion": "fecha_recepcion no anterior a fecha_orden; cada recepción apunta a una línea válida; cada entrada por compra apunta a una recepción.",
+      "fundamento": "trazabilidad",
+      "referencias": ["Ren et al. (2011)", "Güths et al. (2023)"],
+      "texto_dashboard": "Comprar no significa recibir: las entregas pueden ocurrir después y en partes.",
+      "limitacion": "La estructura real podría registrar estos eventos en una sola tabla."
+    },
+    {
+      "regla_id": "R06",
+      "categoria": "recepciones",
+      "enunciado": "La suma recibida por línea no supera la cantidad ordenada salvo que exista una bandera explícita de sobreentrega.",
+      "bases_afectadas": ["ordenes_compra", "recepciones"],
+      "verificacion": "Suma de cantidad_recibida por orden y línea menor o igual a cantidad_ordenada, o excepción documentada.",
+      "fundamento": "coherencia_registro",
+      "referencias": ["Data Brief: consistencia de compras"],
+      "texto_dashboard": "Las recepciones parciales se concilian con la cantidad solicitada.",
+      "limitacion": "No representa tolerancias contractuales hasta conocerlas."
+    },
+    {
+      "regla_id": "R07",
+      "categoria": "inventario",
+      "enunciado": "El saldo de bodega se reconstruye a partir del saldo inicial, entradas, salidas, devoluciones, transferencias y ajustes con signos definidos.",
+      "bases_afectadas": ["movimientos_bodega"],
+      "verificacion": "Reconciliación exacta por proyecto, bodega, material y orden temporal.",
+      "fundamento": "literatura_y_data_brief",
+      "referencias": ["Castillo Rodríguez et al. (2022)", "Ren et al. (2011)", "Data Brief: stock y consumo"],
+      "texto_dashboard": "El stock se calcula movimiento a movimiento y cada diferencia queda visible.",
+      "limitacion": "Una bodega real incompleta impediría interpretar el saldo como disponibilidad total."
+    },
+    {
+      "regla_id": "R08",
+      "categoria": "transferencias",
+      "enunciado": "Toda transferencia genera una salida y una entrada balanceadas, con el mismo material, unidad y cantidad.",
+      "bases_afectadas": ["movimientos_bodega"],
+      "verificacion": "Pareos uno a uno mediante transferencia_id; suma neta cero entre bodegas.",
+      "fundamento": "coherencia_registro",
+      "referencias": ["Data Brief: transferencias como aspecto a validar"],
+      "texto_dashboard": "Mover material entre bodegas no se cuenta como consumo.",
+      "limitacion": "La fuente real puede no registrar ambos lados de una transferencia."
+    },
+    {
+      "regla_id": "R09",
+      "categoria": "consumo",
+      "enunciado": "Una salida de bodega no se interpreta automáticamente como consumo; debe estar vinculada a una actividad y no ser transferencia, devolución o ajuste.",
+      "bases_afectadas": ["movimientos_bodega", "consumo_analitico"],
+      "verificacion": "es_consumo_proxy solo verdadero bajo criterios declarados; reporte de cobertura y salidas excluidas.",
+      "fundamento": "data_brief_y_criterio_metodologico",
+      "referencias": ["Data Brief: bodega insuficiente", "Ren et al. (2011)"],
+      "texto_dashboard": "El consumo mostrado es un proxy construido desde salidas trazables; no equivale automáticamente a uso físico medido.",
+      "limitacion": "Incluso una salida vinculada puede representar acopio en frente de trabajo."
+    },
+    {
+      "regla_id": "R10",
+      "categoria": "comparabilidad_temporal",
+      "enunciado": "Presupuesto, compras, recepciones, movimientos y avance se comparan en el mismo período y alcance acumulado o periódico.",
+      "bases_afectadas": ["avance_obra", "ordenes_compra", "recepciones", "movimientos_bodega", "consumo_analitico"],
+      "verificacion": "Frecuencia y fecha de corte declaradas; prohibición de comparar un total de proyecto con un período parcial sin ajuste.",
+      "fundamento": "data_brief",
+      "referencias": ["Data Brief: fechas no comparables"],
+      "texto_dashboard": "Todas las comparaciones usan el mismo horizonte y fecha de corte.",
+      "limitacion": "La frecuencia final dependerá del menor nivel temporal disponible en avance y bodega."
+    },
+    {
+      "regla_id": "R11",
+      "categoria": "presupuesto",
+      "enunciado": "Las cantidades reales de Presto se conservan como referencia y su distribución temporal simulada debe reconciliar con el total incluido.",
+      "bases_afectadas": ["maestro_presupuesto", "programacion_obra", "consumo_analitico"],
+      "verificacion": "Suma de cantidad_presupuestada_periodo igual a la cantidad de referencia para cada clave incluida, dentro de tolerancia declarada.",
+      "fundamento": "mrp_y_trazabilidad",
+      "referencias": ["Limbong et al. (2013)", "Widhiawati et al. (2022)"],
+      "texto_dashboard": "El presupuesto real aporta el total; la simulación solo distribuye cuándo se necesitaría.",
+      "limitacion": "La cantidad de referencia y su fórmula conservan las limitaciones ya documentadas en Presto."
+    },
+    {
+      "regla_id": "R12",
+      "categoria": "supuestos",
+      "enunciado": "Todo valor numérico elegido para simular debe registrarse con escenario, unidad, rango, justificación y análisis de sensibilidad previsto.",
+      "bases_afectadas": ["programacion_obra", "avance_obra", "ordenes_compra", "recepciones", "movimientos_bodega"],
+      "verificacion": "Ningún parámetro pendiente puede usarse en el generador; inventario completo de parámetros por ejecución y semilla reproducible.",
+      "fundamento": "transparencia_simulacion",
+      "referencias": ["Data Brief: variables de literatura como antecedentes, no definición definitiva"],
+      "texto_dashboard": "Los parámetros de simulación se muestran como supuestos y pueden revisarse por escenario.",
+      "limitacion": "La literatura respalda variables y métodos, pero no necesariamente valores aplicables a Independencia."
+    },
+    {
+      "regla_id": "R13",
+      "categoria": "separacion_origen",
+      "enunciado": "Cada variable y resultado debe distinguir datos reales, simulados, derivados y supuestos externos.",
+      "bases_afectadas": ["maestro_presupuesto", "programacion_obra", "avance_obra", "ordenes_compra", "recepciones", "movimientos_bodega", "consumo_analitico"],
+      "verificacion": "Campo de origen presente en metadatos y etiqueta visible en dashboard y exportaciones.",
+      "fundamento": "transparencia_metodologica",
+      "referencias": ["Data Brief: diagnóstico de registros"],
+      "texto_dashboard": "Los datos reales, simulados y derivados se identifican por separado.",
+      "limitacion": "Los patrones simulados no describen el comportamiento observado de la constructora."
+    },
+    {
+      "regla_id": "R14",
+      "categoria": "alcance_modelos",
+      "enunciado": "El dashboard integrado realiza EDA, comparaciones de cantidades y regresión lineal múltiple con selección configurable Forward, Backward o Stepwise según AIC. El MRP inicial organiza requerimientos brutos por período.",
+      "bases_afectadas": ["consumo_analitico"],
+      "verificacion": "Correspondencia de las secciones del dashboard con la respuesta del modelo, el método de selección elegido, los diagnósticos y los requerimientos brutos por período.",
+      "fundamento": "alcance_evaluacion",
+      "referencias": ["Data Brief: métodos considerados y alcance etapas 01-03"],
+      "texto_dashboard": "El dashboard muestra EDA, comparación, regresión múltiple y requerimientos brutos por período. Los resultados del modelo se calculan con datos simulados como demostración metodológica.",
+      "limitacion": "La lectura de los coeficientes requiere considerar los diagnósticos del ajuste y el origen simulado de los datos."
+    }
+  ]
+}

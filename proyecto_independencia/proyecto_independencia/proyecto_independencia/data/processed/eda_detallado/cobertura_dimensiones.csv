@@ -1,0 +1,7 @@
+﻿dimension,cobertura_pct,fuente,interpretacion
+clasificacion_proyecto,100.0,Maestro,Clasificación oficial presente.
+representacion_DS01,0.0,Maestro,No se inventan proyectos para completar el dominio.
+tipologia_presupuesto,94.912,Presupuesto,Disponibilidad original.
+tipologia_consumo_origen,0.0,Consumo simulado,Disponibilidad original.
+tipologia_consumo_recuperada,96.318,Cruce presupuesto,Recuperación por llave exacta.
+actividad_salida_bodega,83.385,Bodega,Cobertura global de salidas.

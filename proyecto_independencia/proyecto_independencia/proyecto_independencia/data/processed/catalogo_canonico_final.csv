@@ -1,0 +1,44 @@
+﻿serie,archivo,hoja,formato,rol,estado,categoria,tipologia_presto,col_match_presto,factor_n_viv,cv_match,razon
+DS19,Batalla-296.xlsx,PRAGA II,Batalla,validacion,activo,vivienda_pareada,PAREO PRAGA II,Capitulos,43.0,0.0,hoja activa
+DS19,Batalla-296.xlsx,MALAGA II,Batalla,validacion,activo,vivienda_pareada,PAREO MALAGA II,Capitulos,38.0,0.0,hoja activa
+DS19,Batalla-296.xlsx,DUBLIN,Batalla,validacion,activo,vivienda_pareada,PAREO DUBLIN,Capitulos,29.0,0.0001,hoja activa
+DS19,Batalla-296.xlsx,TOLEDO II,Batalla,validacion,activo,vivienda_pareada,PAREO TOLEDO II,Capitulos,37.0,0.0,hoja activa
+DS19,Batalla-296.xlsx,PEUMO DS19,Batalla,validacion,activo,vivienda_unica,CASA PEUMO DS19,Capitulos,2.0,0.0011,hoja activa
+DS19,Bicentenario V 202.xlsx,PRAGA II,Batalla,validacion,activo,vivienda_pareada,PAREO PRAGA II,Capitulos,30.0,0.0,hoja activa
+DS19,Bicentenario V 202.xlsx,MALAGA II,Batalla,validacion,activo,vivienda_pareada,PAREO MALAGA II,Capitulos,25.0,0.0,hoja activa
+DS19,Bicentenario V 202.xlsx,DUBLIN,Batalla,validacion,activo,vivienda_pareada,PAREO DUBLIN,Capitulos,20.0,0.0001,hoja activa
+DS19,Bicentenario V 202.xlsx,TOLEDO II,Batalla,validacion,activo,vivienda_pareada,PAREO TOLEDO II,Capitulos,25.0,0.0,hoja activa
+DS19,Bicentenario V 202.xlsx,PEUMO DS19,Batalla,validacion,activo,vivienda_unica,CASA PEUMO DS19,Capitulos,2.0,0.0011,hoja activa
+DS49,Pencahue-199.xlsx,QUILLAY,Batalla,validacion,activo,vivienda_unica,CASA QUILLAY,Capitulos,3.0,0.0019,hoja activa
+DS49,Pencahue-199.xlsx,QUILLAY~2,Batalla,validacion,activo,vivienda_pareada,PAREO QUILLAY,Capitulos,91.0,0.0002,hoja activa
+DS49,Pencahue-199.xlsx,QUILLAY 20 UF,Batalla,validacion,activo,vivienda_pareada,PAREO QUILLAY 20 UF,Capitulos,5.0,0.0008,hoja activa
+DS49,Pencahue-199.xlsx,PEUMO 80 UF,Batalla,validacion,activo,vivienda_unica,CASA PEUMO 80 UF,Capitulos,2.0,0.0025,hoja activa
+DS49,San_javier-525.xlsx,MAITEN,Batalla,validacion,activo,vivienda_unica,CASA MAITEN,Capitulos,25.0,0.0011,hoja activa
+DS49,San_javier-525.xlsx,MAITEN~2,Batalla,validacion,activo,vivienda_pareada,PAREO MAITEN,Capitulos,185.0,0.0003,hoja activa
+DS49,San_javier-525.xlsx,MAITEN AMPLIADA,Batalla,validacion,activo,vivienda_pareada,PAREO MAITEN AMPLIADA,Capitulos,3.0,0.0041,hoja activa
+DS49,San_javier-525.xlsx,MAITEN 20 UF,Batalla,validacion,activo,vivienda_pareada,PAREO MAITEN 20 UF,Capitulos,12.0,0.0001,hoja activa
+DS49,San_javier-525.xlsx,MAITEN PREFABRICADA,Batalla,validacion,activo,vivienda_pareada,PAREO MAITEN PREFABRICADA,Capitulos,46.0,0.0,hoja activa
+DS49,San_javier-525.xlsx,PEUMO 80 UF,Batalla,validacion,activo,vivienda_unica,CASA PEUMO 80 UF,Capitulos,7.0,0.0047,hoja activa
+DS49,San_javier-525.xlsx,"SEDE SOCIAL 101,25 M2",Batalla,validacion,activo,equipamiento,"SEDE SOCIAL 101,25 M2",Capitulos,4.0,0.0042,hoja activa
+INMB,bellavista-30.xlsx,MALAGA II,Batalla,validacion,activo,vivienda_pareada,PAREO MALAGA II,Capitulos,6.0,0.0002,hoja activa
+INMB,bellavista-30.xlsx,TOLEDO II,Batalla,validacion,activo,vivienda_pareada,PAREO TOLEDO II,Capitulos,9.0,0.0001,hoja activa
+INMB,Rauquen-55.xlsx,LOCAL COMERCIAL,Batalla,validacion,activo,equipamiento,LOCAL COMERCIAL,Capitulo,2.0,0.0015,hoja activa
+INMB,Rauquen-55.xlsx,PRAGA II,Batalla,validacion,activo,vivienda_pareada,PAREO PRAGA II,Capitulos,13.0,0.0001,hoja activa
+INMB,Rauquen-55.xlsx,MALAGA II,Batalla,validacion,activo,vivienda_pareada,PAREO MALAGA II,Capitulos,14.0,0.0001,hoja activa
+INMB,San_valentin_38.xlsx,LISBOA,Batalla,validacion,activo,vivienda_unica,CASA LISBOA,Capitulos,22.0,0.0001,hoja activa
+INMB,San_valentin_38.xlsx,MOSCU,Batalla,validacion,activo,vivienda_unica,CASA MOSCU,Capitulos,16.0,0.0006,hoja activa
+DS19,Recursos_TALCA - BATALLA DE LIRCAY II - 296 VIV CONTROL.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+DS19,Recursos_TALCA - PARQUE BICENTENARIO V - 202 VIV.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+DS49,Recursos_PENCAHUE - BRISAS DE PENCAHUE - 199 VIV DS49 - VALIDACIN SBANA.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+DS49,Recursos_SAN JAVIER - BRISAS DE LONCOMILLA - 525 VIV - DS49 V2.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+Departamentos,Recursos_TALCA - HACIENDA LA ESMERALDA - EDIFICIO HACIENDA IV 87 DEPTOS.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+Departamentos,Recursos_CURICO - EDIFICIO DON SEBASTIAN DE RAQUEN 126 DEPTOS.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+INMB,Recursos_CURICO - PARQUE BELLAVISTA III - 30 VIV.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+INMB,Recursos_CURICO - VIEDOS DE RAUQUEN - 55 VIV.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+INMB,Recursos_TALCA - CONDOMINIO PARQUE SAN VALENTIN II - 38 VIV.xlsx,Recursos,Presto,base_madre,activo,presupuesto,,,,,presupuesto oficial del proyecto
+DS49,FormatoTipo_3619ff5e-5310-4882-b88d-8dc99148de45 (1).xlsx,QUILLAY,Batalla,validacion,descartado,no_aplica,,,,,duplicado exacto de Pencahue-199
+DS49,FormatoTipo_3619ff5e-5310-4882-b88d-8dc99148de45 (1).xlsx,QUILLAY~2,Batalla,validacion,descartado,no_aplica,,,,,duplicado exacto de Pencahue-199
+DS49,FormatoTipo_3619ff5e-5310-4882-b88d-8dc99148de45 (1).xlsx,QUILLAY 20 UF,Batalla,validacion,descartado,no_aplica,,,,,duplicado exacto de Pencahue-199
+DS49,FormatoTipo_3619ff5e-5310-4882-b88d-8dc99148de45 (1).xlsx,PEUMO 80 UF,Batalla,validacion,descartado,no_aplica,,,,,duplicado exacto de Pencahue-199
+Departamentos,Hacienda iv 87 (SIN DATOS).xlsx,Sin modelos,Batalla,validacion,vacio,no_aplica,,,,,esqueleto vacío
+Departamentos,rauqen 126 (SIN DATOS).xlsx,Sin modelos,Batalla,validacion,vacio,no_aplica,,,,,esqueleto vacío

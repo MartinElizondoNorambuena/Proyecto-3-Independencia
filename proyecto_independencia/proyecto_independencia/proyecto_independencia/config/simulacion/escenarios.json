@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "semilla": 20261021,
+  "inicio_portafolio": "2025-01-06",
+  "proveedores_anonimos": 6,
+  "calendario_supuesto": {
+    "dias_laborales": [0, 1, 2, 3, 4],
+    "feriados": [],
+    "nota": "Calendario de simulación de lunes a viernes; debe parametrizarse con los calendarios operacionales al implementar el flujo."
+  },
+  "nota_parametrizacion": {
+    "estado": "exploratorio_no_calibrado",
+    "proposito": "Comparar sensibilidad del flujo y demostrar trazabilidad mientras no haya registros operacionales completos.",
+    "respaldo": "La literatura chilena e internacional respalda los procesos y relaciones representados, pero no estima estos valores para Constructora Independencia.",
+    "interpretacion": "Los escenarios no son pronósticos ni probabilidades de ocurrencia. No deben presentarse como comportamiento esperado de la empresa.",
+    "criterio_recalibracion": "Usar Presto ya disponible y fuentes públicas chilenas cuando midan la variable pertinente; complementar mecanismos con casos publicados. Si no hay cifra pública comparable, mantener sensibilidad hipotética sin asignar probabilidades ni solicitar registros confidenciales de la empresa.",
+    "revision_fuentes_2026_11": "Se decidió no aplicar variación simulada a los precios de compra. Las órdenes usan el precio unitario de referencia de Presto; el cruce exploratorio con IPMIC queda como antecedente, no se aplica al generador.",
+    "proxima_accion": "Revisar y aprobar las reglas simuladas restantes por base antes de modificar parámetros o regenerar datos."
+  },
+  "escenarios": [
+    {
+      "escenario_id": "favorable",
+      "retraso_avance_medio_semanas": 0.0,
+      "retraso_avance_sd_semanas": 0.5,
+      "lead_time_min_dias": 3,
+      "lead_time_max_dias": 7,
+      "retraso_recepcion_min_dias": -1,
+      "retraso_recepcion_max_dias": 2,
+      "probabilidad_entrega_parcial": 0.10,
+      "factor_cantidad_compra": 1.00,
+      "factor_consumo_total": 0.95,
+      "cobertura_consumo_proxy": 0.95,
+      "stock_inicial_proporcion": 0.10
+    },
+    {
+      "escenario_id": "base",
+      "retraso_avance_medio_semanas": 1.0,
+      "retraso_avance_sd_semanas": 1.0,
+      "lead_time_min_dias": 5,
+      "lead_time_max_dias": 14,
+      "retraso_recepcion_min_dias": 0,
+      "retraso_recepcion_max_dias": 5,
+      "probabilidad_entrega_parcial": 0.25,
+      "factor_cantidad_compra": 1.05,
+      "factor_consumo_total": 0.95,
+      "cobertura_consumo_proxy": 0.85,
+      "stock_inicial_proporcion": 0.08
+    },
+    {
+      "escenario_id": "adverso",
+      "retraso_avance_medio_semanas": 3.0,
+      "retraso_avance_sd_semanas": 1.5,
+      "lead_time_min_dias": 10,
+      "lead_time_max_dias": 28,
+      "retraso_recepcion_min_dias": 2,
+      "retraso_recepcion_max_dias": 14,
+      "probabilidad_entrega_parcial": 0.45,
+      "factor_cantidad_compra": 1.10,
+      "factor_consumo_total": 0.90,
+      "cobertura_consumo_proxy": 0.70,
+      "stock_inicial_proporcion": 0.05
+    }
+  ],
+  "advertencia": "Todos los valores numéricos de este archivo son parámetros de sensibilidad para demostrar y comparar el flujo analítico; su calibración se realizará con registros operacionales."
+}

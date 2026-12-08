@@ -1,0 +1,4 @@
+﻿escenario,proyectos,materiales,valor_compras_clp,cantidad_comprada,lead_time_medio_dias,lead_time_p90_dias,recepciones_parciales_pct,retraso_avance_medio_dias,retraso_avance_max_dias,stock_minimo,cantidad_presupuestada,cantidad_consumo_proxy
+favorable,9,1654,31521449412.89,32268635.3,5.575,8.0,18.293,1.275,8,0.002,32268635.301,29180490.091
+base,9,1654,33097521885.13,33882067.065,12.174,17.0,40.736,7.654,22,0.002,32268635.301,26491318.189
+adverso,9,1654,34673594355.57,35495498.83,27.3,36.0,62.213,20.895,50,0.001,32268635.301,20857422.053
